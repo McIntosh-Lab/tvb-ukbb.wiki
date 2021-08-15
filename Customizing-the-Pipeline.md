@@ -1,4 +1,4 @@
-# Customizing the Pipeline
+
 This page contains instructions for customizing the TVB-UKBB pipeline for different datasets.
 
 ## init_vars
