@@ -1,0 +1,1 @@
+Information about the structure of the QC pipeline.
