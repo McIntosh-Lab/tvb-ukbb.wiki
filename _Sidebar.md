@@ -2,7 +2,9 @@
 * [Introduction](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Introduction)
 * [User Guide](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/User-Guide)
   <details>
-    <summary>[Pipeline Overview](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Pipeline-Overview)</summary>
+    <summary>
+[Pipeline Overview](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Pipeline-Overview)
+</summary>
     * [Structural](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Structural)
     * [Diffusion](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Diffusion)
     * [Functional](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Functional)
