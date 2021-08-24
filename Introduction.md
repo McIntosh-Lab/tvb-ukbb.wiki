@@ -1,5 +1,9 @@
 ## Pipeline Overview
 
+The TheVirtualBrain - UK Biobank (TVB-UKBB) Pipeline project is a multi-modal MRI processing pipeline written in Python, bash, MATLAB, and R. It uses FSL as the basic building blocks and is heavily based on the UK Biobank Pipeline, developed by the FMRIB Analysis Group, University of Oxford.
+
+The TVB implementation includes the addition of a user-provided parcellation for 1) computing ROI-based timeseries and functional connectivity (Pearson correlations) using resting-state fMRI; and 2) connectome construction using diffusion-weighted imaging tractography.
+
 ## Rationale
 TVB
 
