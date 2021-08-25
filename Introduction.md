@@ -4,10 +4,19 @@ The TheVirtualBrain - UK Biobank (TVB-UKBB) Pipeline project is a multi-modal MR
 
 The TVB implementation includes the addition of a user-provided parcellation for 1) computing ROI-based timeseries and functional connectivity (Pearson correlations) using resting-state fMRI; and 2) connectome construction using diffusion-weighted imaging tractography.
 
+
+
 ## Rationale
 TVB
 
 ## Use Cases
 Past Datasets (Cam-CAN, ADNI)
 
-[Link to Paper](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki)
+
+## References
+
+[Link to TVB-UKBB Paper](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki)
+
+The original `UK_biobank_pipeline` is explained in detail in the paper [Image Processing and Quality Control for the first 10,000 Brain Imaging Datasets from UK Biobank](http://www.biorxiv.org/content/early/2017/04/24/130385).
+
+Tractography for connectome construction is based on methods validated using tracer data in macaques (see Shen et al. 2019 https://doi.org/10.1016/j.neuroimage.2019.02.018).
