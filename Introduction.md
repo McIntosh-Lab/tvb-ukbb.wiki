@@ -12,6 +12,8 @@ TVB
 ## Use Cases
 Past Datasets (Cam-CAN, ADNI)
 
+Currently, gradient distortion correction, TOPUP distortion correction, NODDI,  AUTOPTX, task fMRI and susceptibility-weighted imaging processing from the original UKBiobank pipeline are either not implemented or remain untested.
+
 
 ## References
 
