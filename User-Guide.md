@@ -8,6 +8,8 @@ This is a general user guide. It will serve as an overview of the pipeline's str
   * [Quality Control](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Quality-Control)
   * [Miscellaneous Tools](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Miscellaneous-Tools)
 * [Installation](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Installation)
+  * [Installing on Compute Canda](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Installing-on-Compute-Canada)
+  * [Installing on SGE](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Installing-on-SGE)
 * [Customizing the pipeline to your dataset](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Customizing-the-Pipeline)
   * [Modifying IDP Generation](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Modifying-IDP-Generation)
   * [Modifying QC Generation](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Modifying-QC-Generation)
