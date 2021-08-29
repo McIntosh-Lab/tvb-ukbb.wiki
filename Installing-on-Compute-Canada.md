@@ -6,7 +6,8 @@ This page contains instructions for installing the TVB-UKBB pipeline for users u
 ## Downloading the TVB-UKBB Pipeline
 
 [git-lfs](http://git-lfs.github.com) needs to be installed and loaded in order to download some of the larger files in the pipeline from the repository:
-```module load git-lfs
+```
+module load git-lfs
 git lfs install
 git clone --branch <branch_of_interest> https://github.com/McIntosh-Lab-RRI/tvb-ukbb.git
 ```
