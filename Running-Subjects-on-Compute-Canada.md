@@ -14,12 +14,12 @@ module load singularity
 ## Submitting a Single Subject
 
 Once the Singularity Image has been loaded, there are three options for submitting a single subject:
-1. [Running `bb_pipeline.py` inside the Singularity Image](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Running-Subjects-on-Compute-Canada#running-bb_pipelinepy-inside-the-singularity-image)
+1. [Running `bb_pipeline.py` from inside the Singularity Image](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Running-Subjects-on-Compute-Canada#running-bb_pipelinepy-from-inside-the-singularity-image)
 2. [Running `singularity run`](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Running-Subjects-on-Compute-Canada#running-singularity-run)
 3. [Running `submit_subject.sh`](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Running-Subjects-on-Compute-Canada#running-submit_subjectsh)
 <br>
 
-### Running `bb_pipeline.py` inside the Singularity Image
+### Running `bb_pipeline.py` from inside the Singularity Image
 
 Enter the Singularity Shell:
 ```
