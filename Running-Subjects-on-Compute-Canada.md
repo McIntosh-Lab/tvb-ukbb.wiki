@@ -45,7 +45,7 @@ python <path/to/tvb-ukbb>/bb_pipeline_tools/bb_pipeline.py subjDir
 
 <br>
 
-### Subject Submission Script
+### Running `submit_subject.sh`
 
 ```	
 cd <path/to/dir/containing/subjects>
