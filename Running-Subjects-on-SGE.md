@@ -2,7 +2,7 @@
 
 This page contains instructions for running subjects through the TVB-UKBB pipeline on Sun Grid Engine (SGE) systems.
 
-# Sun Grid Engine (SGE)
+
 ## Running
 
 
