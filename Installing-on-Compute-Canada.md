@@ -17,7 +17,7 @@ The pipeline can also be transferred to Compute Canada from a local machine or a
 
 ## Downloading the Singularity Image
 
-The pipeline must be run from inside a Singularity image, which provides a consistent software environment with installations of all the required packages. The Singularity image can be downloaded [here](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Installing-on-Compute-Canada) and and placed in an accessible location on the Compute Canada server.
+The pipeline must be run from inside a Singularity image, which provides a consistent software environment with pre-loaded installations of all the required packages. The Singularity image can be downloaded [here](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Installing-on-Compute-Canada) and should be placed in an accessible location on the Compute Canada server.
 
 
 
