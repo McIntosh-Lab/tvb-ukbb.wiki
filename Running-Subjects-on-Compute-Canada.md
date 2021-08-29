@@ -19,7 +19,21 @@ Once the Singularity Image has been loaded, there are three options for submitti
 3. [Subject Submission Script](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Running-Subjects-on-Compute-Canada#subject-submission-script)
 
 ### Running `bb_pipeline.py` inside the Singularity Image
+```
+singularity shell -B /scratch -B /cvmfs -B /project -B ~/.Xauthority <path/to/singularity/image/file>
+. /your/path/to/tvb-ukbb/init_vars
+```
+`cd` to the directory containing your subject directory, e.g., `subjDir`.
+
+Run a subject with
+```
+python <path/to/tvb-ukbb>/bb_pipeline_tools/bb_pipeline.py subjDir
+```
+
 ### Running `singularity run`
+
+
+
 ### Subject Submission Script
 
 ```	
