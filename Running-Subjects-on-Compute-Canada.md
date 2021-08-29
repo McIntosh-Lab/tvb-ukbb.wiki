@@ -23,25 +23,28 @@ Once the Singularity Image has been loaded, there are three options for submitti
 
 Enter the Singularity Shell:
 ```
-singularity shell -B /scratch -B /cvmfs -B /project -B ~/.Xauthority <path/to/singularity/image/file>
+singularity shell --nv -B /scratch -B /cvmfs -B /project -B ~/.Xauthority <path/to/singularity/image/file>
 ```
 
 Initialize environment variables with:
 ```
-. </your/path/to/tvb-ukbb/init_vars>
+. <path/to/tvb-ukbb/init_vars>
 ```
 
-`cd` to the directory containing your subject directory (e.g. subject directory named `subjDir`).
+`cd` to the directory containing your subject directory (e.g. subject directory named `<subjDir>`. **<subjDir> must be the name of the subject's directory only - not the file path to that directory**).
 
 Run the subject with
 ```
-python <path/to/tvb-ukbb>/bb_pipeline_tools/bb_pipeline.py subjDir
+python <path/to/tvb-ukbb>/bb_pipeline_tools/bb_pipeline.py <subjDir>
 ```
 
 <br>
 
 ### Running `singularity run`
 
+```
+singularity run --nv -B /scratch -B /cvmfs -B /project <path/to/singularity/image/file> <subjDir> <path/to/tvb-ukbb/>
+```
 
 <br>
 
@@ -49,7 +52,7 @@ python <path/to/tvb-ukbb>/bb_pipeline_tools/bb_pipeline.py subjDir
 
 ```	
 cd <path/to/dir/containing/subjects>
-sbatch -J <subject> <path/to/submit_subject.sh> <subject>
+sbatch -J <subject> <path/to/submit_subject.sh> <subjDir>
 ```
 
 Here is an example `submit_subject.sh` script:
@@ -68,6 +71,8 @@ Here is an example `submit_subject.sh` script:
 singularity run --nv -B /scratch -B /cvmfs -B /project <path/to/singularity/image/file> ${1} <path/to/tvb-ukbb_pipeline>
 
 ```
+
+<br>
 
 ## Batching Multiple Subjects
 
