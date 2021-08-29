@@ -31,7 +31,7 @@ Initialize environment variables with:
 . </your/path/to/tvb-ukbb/init_vars>
 ```
 
-`cd` to the directory containing your subject directory, e.g., `subjDir`.
+`cd` to the directory containing your subject directory (e.g. subject directory named `subjDir`).
 
 Run the subject with
 ```
