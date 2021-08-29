@@ -1,15 +1,6 @@
 
 This page contains instructions for installing the TVB-UKBB pipeline on Sun Grid Engine (SGE) systems (specifically RRI users).
 
-# General Installation Instructions
-
-TVB - UK Biobank Pipeline
-===================
-
-The `TVB - UK Biobank Pipeline` project is a multi-modal MRI processing pipeline written in Python, bash, MATLAB, and R. It uses [FSL](http://fsl.fmrib.ox.ac.uk/fsl/fslwiki/) as the basic building blocks and is heavily based on [the UK Biobank Pipeline](https://git.fmrib.ox.ac.uk/falmagro/UK_biobank_pipeline_v_1), developed by the [FMRIB Analysis Group, University of Oxford](https://www.win.ox.ac.uk/research/analysis-research).
-
-The TVB implementation includes the addition of a user-provided parcellation for 1) computing ROI-based timeseries and functional connectivity (Pearson correlations) using resting-state fMRI; and 2) connectome construction using diffusion-weighted imaging tractography.
-
 
 
 Dependencies
@@ -30,7 +21,7 @@ Note: these software versions are what we used to develop the pipeline. Newer ve
 Installation
 ------------
 
-**RRI USERS - PLEASE COMPLETE THIS STEP FIRST**
+**CONDA SETUP**
 
 Note: these instructions are specifically for `gateway`. This has not been tested on any other system so it is advised to install onto `gateway`.
 * Copy the following and paste it at the bottom of your .bashrc file in your home directory on `gateway`:
