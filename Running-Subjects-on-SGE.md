@@ -5,8 +5,6 @@ This page contains instructions for running subjects through the TVB-UKBB pipeli
 # Sun Grid Engine (SGE)
 ## Running
 
-Usage
------
 
 Following the installation example above,
 
