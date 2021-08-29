@@ -10,6 +10,9 @@ salloc --time=1:0:0 --ntasks=4 --mem=16G --nodes=1 --gres=gpu:1 --account=<accou
 module load StdEnv/2020 gcc/9.3.0 afni/20.3.05 freesurfer/7.1.0 
 module load singularity
 ```
+
+## Submitting a Single Subject
+
 Once the Singularity Image has been loaded, there are three options for submitting a single subject:
 1. [Running `bb_pipeline.py` inside the Singularity Image](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Running-Subjects-on-Compute-Canada#running-bb_pipelinepy-inside-the-singularity-image)
 2. [Running `singularity run`](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Running-Subjects-on-Compute-Canada#running-singularity-run)
@@ -41,5 +44,5 @@ singularity run --nv -B /scratch -B /cvmfs -B /project <path/to/singularity/imag
 
 ```
 
-## Batching
+## Batching Multiple Subjects
 
