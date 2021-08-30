@@ -18,6 +18,8 @@ Currently, gradient distortion correction, TOPUP distortion correction, NODDI,  
 
 ## Subject Ages
 
+## BIDS-Compliant Outputs
+
 
 ## Image-Derived Phenotypes (IDPs)
 See [Image-Derived Phenotypes (IDPs)](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki)
