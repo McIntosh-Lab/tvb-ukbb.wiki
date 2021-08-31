@@ -2,7 +2,7 @@
 
 This page contains instructions for running subjects through the TVB-UKBB pipeline on Compute Canada.
 
-## Loading Singularity Image
+## Loading the Singularity Image
 ```
 mkdir -p /home/$USER/.local/easybuild/modules/2020/Core/freesurfer
 cp <path/to/7.1.0.lua> /home/$USER/.local/easybuild/modules/2020/Core/freesurfer/
