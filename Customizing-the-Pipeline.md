@@ -22,8 +22,8 @@ Currently, gradient distortion correction, TOPUP distortion correction, NODDI,  
 
 
 ## Image-Derived Phenotypes (IDPs)
-See [Image-Derived Phenotypes (IDPs)](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki)
+See [Modifying IDP Generation](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Modifying-IDP-Generation)
 
 ## Quality Control (QC) Report
-See [Quality Control (QC) Report](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki)
+See [Modifying QC Generation](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Modifying-QC-Generation)
 
