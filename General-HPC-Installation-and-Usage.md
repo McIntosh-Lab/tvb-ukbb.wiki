@@ -1,0 +1,57 @@
+General and HPC installation is now relatively straightforward thanks to the encapsulation of the core software dependencies in a Singularity container. This streamlines the process for submitting subjects as jobs to a HPC cluster using a job scheduler, e.g. SLURM. If you do not already have Singularity installed on your target machine, you can check out their [installation instructions here](https://sylabs.io/guides/3.5/admin-guide/installation.html).
+
+## Installation Steps
+
+1) Pull the Singularity container from the Sylabs Cloud library to wherever convenient. You can check out the [webpage for it here](https://cloud.sylabs.io/library/noahfl/tvb/tvb-ukbb).  
+
+    `singularity pull library://noahfl/tvb/tvb-ukbb:latest`
+
+2) Note: the container doesn't have the repository installed into it since the container is read-only, so you have to have your own copy of the pipeline installed. Clone the git repository to wherever convenient:
+
+    `git clone https://github.com/McIntosh-Lab-RRI/tvb-ukbb.git`
+
+3) Modify `init_vars` in the repository's root directory so that the appropriate environment variables point to the correct locations of your remaining installed dependencies. Here are the variables you'll most likely need to change:
+    `AFNIDIR`
+    `FREESURFER_HOME` (might be commented out; if so please uncomment)
+    `ANTSPATH`
+
+    Other variables you might want change include:
+
+    `SUBJECT_AGE_LIST`
+
+    `AGE_SPECIFIC_TEMPLATE_LIST`
+
+    `PARC_IMG`
+
+    `PARC_LUT`
+
+    `SUSCEPT_ROIS`
+
+    `SUSCEPT_PARC_IMG`
+
+    `TRAINING_FILE`
+
+
+## Usage
+
+### Running a subject
+
+To try out the container on a subject, (modify and) try the following:
+
+`cd /path/to/subs`
+
+`singularity run --nv -B /home /path/to/tvb-ukbb_latest.sif subject_dir /path/to/tvb-ukbb`
+
+### Using an interactive session
+
+To run an interactive session using the container, (modify and) try the following:
+
+`singularity shell --nv -B /home /path/to/tvb-ukbb_latest.sif`
+
+Once in the shell, source your `init_vars` file:
+
+`. /path/to/tvb-ukbb/init_vars`
+
+## HPC Notes
+
+If you'd like to see how our configuration looks for our HPC setup on Compute Canada, check out the Compute Canada installation page.
