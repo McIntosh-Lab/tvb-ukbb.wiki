@@ -4,12 +4,12 @@ This page contains instructions for installing the TVB-UKBB pipeline. Instructio
 
 # General/Standard HPC
 The installation process for a general user or for a HPC system is largely the same. General users can ignore most of the installation steps pertaining to SLURM in this guide.
-## Installation
+## Installation and Basic Usage
 [General HPC Installation and Usage](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/General-HPC-Installation-and-Usage)
 
 # Compute Canada
-## Installation
-[Installing on Compute Canda](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Installing-on-Compute-Canada)
+## Installation and Basic Usage
+[Installing and Basic Usage Instructions for Compute Canada](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Installing-on-Compute-Canada)
 
 
 # Sun Grid Engine (SGE) for RRI Users
