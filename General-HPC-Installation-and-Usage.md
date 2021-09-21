@@ -6,11 +6,15 @@ General and HPC installation is now relatively straightforward thanks to the enc
 
     `singularity pull library://noahfl/tvb/tvb-ukbb:latest`
 
-2) Note: the container doesn't have the repository installed into it since the container is read-only, so you have to have your own copy of the pipeline installed. Clone the git repository to wherever convenient:
+2) Install [git-lfs](https://git-lfs.github.com/) so large files from the repository can be downloaded properly. This only needs to be run once for your user account:
+
+    `git lfs install`
+
+3) Note: the container doesn't have the repository installed into it since the container is read-only, so you have to have your own copy of the pipeline installed. Clone the git repository to wherever convenient:
 
     `git clone https://github.com/McIntosh-Lab-RRI/tvb-ukbb.git`
 
-3) Modify `init_vars` in the repository's root directory so that the appropriate environment variables point to the correct locations of your remaining installed dependencies. Here are the variables you'll most likely need to change:
+4) Modify `init_vars` in the repository's root directory so that the appropriate environment variables point to the correct locations of your remaining installed dependencies. Here are the variables you'll most likely need to change:
     `AFNIDIR`
     `FREESURFER_HOME` (might be commented out; if so please uncomment)
     `ANTSPATH`
