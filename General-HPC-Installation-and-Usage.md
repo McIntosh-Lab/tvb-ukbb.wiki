@@ -72,4 +72,4 @@ Now you can run parts of the pipeline individually or use the environment intera
 
 ## HPC Notes
 
-If you'd like to see how our configuration looks for our HPC setup on Compute Canada, check out the Compute Canada installation page.
+If you'd like to see how our configuration looks for our HPC setup on Compute Canada, check out the [Compute Canada installation](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Installing-and-Basic-Usage-on-Compute-Canada) and usage page.
