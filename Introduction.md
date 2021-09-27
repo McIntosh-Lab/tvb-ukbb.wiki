@@ -7,7 +7,7 @@ The TVB implementation includes the addition of a user-provided parcellation for
 
 
 ## Rationale
-TVB
+[TheVirtualBrain](https://thevirtualbrain.org/tvb/zwei) (TVB) is an open source software platform for simulating brain dynamics. The outputs from the TVB-UKBB MRI pipeline can be directly inputted into TVB for connectome-based modelling. 
 
 ## Use Cases
 Past Datasets (Cam-CAN, ADNI)
