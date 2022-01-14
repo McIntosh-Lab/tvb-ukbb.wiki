@@ -52,12 +52,19 @@ Other variables you might want change include:
 
 ### Configure FreeSurfer
 
+Note: installation steps for McIntosh Lab members and other users are different. See below.
+
+#### McIntosh Lab
 FreeSurfer has a group installation for McIntosh Lab members. If you're not a McIntosh lab member but want to use FreeSurfer 7.1 on Compute Canada, check out [the FreeSurfer documentation for Compute Canada](https://docs.computecanada.ca/wiki/FreeSurfer). If you're a McIntosh Lab member, just follow these easy instructions to configure FreeSurfer for your account. In your home directory, copy and paste these commands to run:
 
     mkdir -p /home/$USER/.local/easybuild/modules/2020/Core/freesurfer
     cp /project/def-rmcintos/noahfl/7.1.0.lua /home/$USER/.local/easybuild/modules/2020/Core/freesurfer/
 
 And that's it.
+
+#### Other Users
+
+See the [Compute Canada Wiki entry for FreeSurfer](https://docs.computecanada.ca/wiki/FreeSurfer) for information on how to configure a single-user or shared installation for FreeSurfer.
 
 ## Usage
 
