@@ -9,7 +9,7 @@ Currently, gradient distortion correction, NODDI,  AUTOPTX, task fMRI and suscep
 ## init_vars
 
 ## Parcellations
-You may use any brain parcellation you wish with our pipeline. Your parcellation should be a NIFTI image specified on FSL's MNI152 1mm template and placed in `/templates/parcellations`. A tab-separated look-up table with ROI label intensities and ROI names must also be provided in the same directory. Both the parcellation and look-up table should be referenced appropriately in the `init_vars` file.
+You may use any brain parcellation you wish with the TVB-UKBB pipeline. Your parcellation should be a NIFTI image specified on FSL's MNI152 1mm template and placed in `/templates/parcellations`. A tab-separated look-up table with ROI label intensities and ROI names must also be provided in the same directory. Both the parcellation and look-up table should be referenced appropriately in the `init_vars` file.
 
 ## .RData Training File
 FIX works best with a trained-weights (.RData) file that is specific to your dataset. Steps for creating one are described in the FIX User Guide [here](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FIX/UserGuide#Training_datasets).
