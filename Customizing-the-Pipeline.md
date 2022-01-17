@@ -6,7 +6,7 @@ Parameter settings for processing toolboxes need to be customized to the acquisi
 Currently, gradient distortion correction, NODDI,  AUTOPTX, task fMRI and susceptibility-weighted imaging processing from the original UKBiobank pipeline are either not implemented or remain untested.
 
 
-## init_vars
+## init_vars file
 
 ## Parcellations
 You may use any brain parcellation you wish with the TVB-UKBB pipeline. Your parcellation should be a NIFTI image of gray matter ROIs specified on FSL's MNI152 1mm template and placed in `/templates/parcellations`. A tab-separated look-up table with ROI label intensities and ROI names must also be provided in the same directory. Both the parcellation and look-up table should be referenced appropriately in the `init_vars` file.
@@ -20,7 +20,7 @@ Your .RData file should be placed in `bb_functional_pipeline/bb_fix_dir/training
 
 ## Age-specific Templates
 
-## Subject Ages
+### Subject Ages
 
 ## BIDS-Compliant Outputs
 
