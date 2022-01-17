@@ -1,10 +1,10 @@
 This page contains frequently asked questions and common mistakes.
 
-* [Question 1?](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/FAQ#question-1)
+* [Why does FIX (FMRIB's ICA-based Xnoiseifier) perform poorly?](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/FAQ/_edit#why-does-fix-fmribs-ica-based-xnoiseifier-perform-poorly)
 * [Question 2?](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/FAQ#question-2)
 
-## Question 1?
-Answer.
+## Why does FIX (FMRIB's ICA-based Xnoiseifier) perform poorly?
+FIX performance will depend on the training dataset. In our repository, we include trained-weights files for the ADNI3 and Cam-CAN datasets. If you aren't using these datasets, we recommend creating a trained-weights (.RData) file for FIX specific to your dataset. More information can be found [here](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FIX/UserGuide#Training_datasets).
 
 ## Question 2?
 Answer.
