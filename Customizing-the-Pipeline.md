@@ -13,7 +13,7 @@ Currently, gradient distortion correction, NODDI,  AUTOPTX, task fMRI and suscep
 ## .RData Training File
 FIX works best with a trained-weights (.RData) file that is specific to your dataset. Steps for creating one are described in the FIX User Guide [here](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FIX/UserGuide#Training_datasets).
 
-.RData training files for FIX should be compatible with R 3.4.1. .RData files created in newer versions of R may work but there is no guarantee. It is recommended to create training files using the conda env and included R version.
+.RData training files for FIX should be compatible with R 3.4.1. .RData files created in newer versions of R may work but there is no guarantee. We recommend that you create training files using the conda env and included R version.
 
 Your .RData file should be placed in `bb_functional_pipeline/bb_fix_dir/training_files` and referenced appropriately in the `init_vars` file.
 
