@@ -19,7 +19,7 @@ Install [`git-lfs`](https://git-lfs.github.com/) so large files from the reposit
 
 Note: the container doesn't have the repository installed into it since the container is read-only, so you have to have your own copy of the pipeline installed. Clone the git repository to wherever convenient:
 
-    git clone https://github.com/McIntosh-Lab-RRI/tvb-ukbb.git
+    git clone https://github.com/McIntosh-Lab/tvb-ukbb.git
 
 ### Modify `init_vars`
 
@@ -72,4 +72,4 @@ Now you can run parts of the pipeline individually or use the environment intera
 
 ## HPC Notes
 
-If you'd like to see how our configuration looks for our HPC setup on Compute Canada, check out the [Compute Canada installation](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Installing-and-Basic-Usage-on-Compute-Canada) and usage page.
+If you'd like to see how our configuration looks for our HPC setup on Compute Canada, check out the [Compute Canada installation](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Installing-and-Basic-Usage-on-Compute-Canada) and usage page.
