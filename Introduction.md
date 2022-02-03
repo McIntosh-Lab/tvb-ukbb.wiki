@@ -17,7 +17,7 @@ Currently, gradient distortion correction, TOPUP distortion correction, NODDI,  
 
 ## References
 
-[Link to TVB-UKBB Paper](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki)
+[Link to TVB-UKBB Paper](https://github.com/McIntosh-Lab/tvb-ukbb/wiki)
 
 The original `UK_biobank_pipeline` is explained in detail in the paper [Image Processing and Quality Control for the first 10,000 Brain Imaging Datasets from UK Biobank](http://www.biorxiv.org/content/early/2017/04/24/130385).
 
