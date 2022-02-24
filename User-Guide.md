@@ -1,12 +1,6 @@
 This is a general user guide. It will serve as an overview of the pipeline's structure, tools, and steps for running subjects.
 
-* [Pipeline Overview](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Pipeline-Overview)
-  * [Structural](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Structural)
-  * [Diffusion](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Diffusion)
-  * [Functional](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Functional)
-  * [Image-Derived Phenotypes](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Image-Derived-Phenotypes)
-  * [Quality Control](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Quality-Control)
-  * [Miscellaneous Tools](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Miscellaneous-Tools)
+
 * [Installation](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Installation)
   * [Installing on Compute Canda](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Installing-on-Compute-Canada)
   * [Installing on SGE](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Installing-on-SGE)
@@ -17,3 +11,4 @@ This is a general user guide. It will serve as an overview of the pipeline's str
   * [Modifying IDP Generation](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Modifying-IDP-Generation)
   * [Modifying QC Generation](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Modifying-QC-Generation)
 * [Examples](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Examples)
+* [Miscellaneous Tools](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Miscellaneous-Tools)
