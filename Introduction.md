@@ -17,7 +17,13 @@ Currently, gradient distortion correction, TOPUP distortion correction, NODDI,  
 
 ## References
 
-[Link to TVB-UKBB Paper](https://github.com/McIntosh-Lab/tvb-ukbb/wiki)
+### Paper
+
+This code supports the submitted paper "**A robust modular automated neuroimaging pipeline for model inputs to TheVirtualBrain**" by Noah Frazier-Logue, Justin Wang, Zheng Wang, Devin Sodums, Anisha Khosla, Alexandria Samson, Anthony R. McIntosh, and Kelly Shen.
+
+See here for the paper preprint: https://doi.org/10.1101/2022.02.24.481836
+
+## 
 
 The original `UK_biobank_pipeline` is explained in detail in the paper [Image Processing and Quality Control for the first 10,000 Brain Imaging Datasets from UK Biobank](http://www.biorxiv.org/content/early/2017/04/24/130385).
 
