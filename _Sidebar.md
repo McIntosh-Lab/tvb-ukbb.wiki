@@ -9,6 +9,7 @@
     * [Running Subjects on Compute Canada](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Running-Subjects-on-Compute-Canada)
     * [Running Subjects on SGE](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Running-Subjects-on-SGE)
   * [Customizing the pipeline to your dataset](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Customizing-the-Pipeline)
+    * [Dataset-specific Features](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Dataset-specific-features)
     * [Modifying IDP Generation](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Modifying-IDP-Generation)
     * [Modifying QC Generation](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Modifying-QC-Generation)
   * [Examples](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Examples)
