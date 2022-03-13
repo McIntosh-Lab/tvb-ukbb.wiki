@@ -8,6 +8,7 @@ Certain features of the pipeline are built for specific datasets and are therefo
 
 If T2 FLAIR images are available in your dataset, the pipeline can use outputs of white matter lesion classification (FSL’s BIANCA) to exclude any misclassified voxels from the grey matter mask and add them back to the white matter mask.
 
+<br>
 
 ## Cam-CAN
 
