@@ -7,7 +7,7 @@ Certain features of the pipeline are built for specific datasets and are therefo
 
 ### BIANCA-informed segmentation
 
-If T2 FLAIR images are available in your dataset, the pipeline can use outputs of white matter lesion classification (FSL’s BIANCA) to exclude any misclassified voxels from the grey matter mask and add them back to the white matter mask.
+Inaccuracies in the grey matter mask may arise due to the presence of white matter pathology. If T2 FLAIR images are available in your dataset, the pipeline can use outputs of white matter lesion classification (FSL’s BIANCA) to exclude any misclassified voxels from the grey matter mask and add them back to the white matter mask.
 
 <br>
 
