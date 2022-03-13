@@ -1,5 +1,6 @@
 Certain features of the pipeline are built for specific datasets and are therefore only supported in specific branches of the pipeline.
 
+<br>
 
 
 ## ADNI3
@@ -12,7 +13,7 @@ If T2 FLAIR images are available in your dataset, the pipeline can use outputs o
 
 ## Cam-CAN
 
-### [Age-specific segmentation](bb_structural_pipeline/bb_struct_init)
+### Age-specific segmentation
 
 Inaccuracies in the grey matter mask may arise due to the presence of white matter pathology. If T2 FLAIR images are not available in your dataset, age-specific segmentation can be used to address these inaccuracies. Age-specific image classes are used as tissue priors for each subject's grey matter segmentation.
 
