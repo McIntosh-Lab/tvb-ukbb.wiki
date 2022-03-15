@@ -9,7 +9,6 @@ Certain features of the pipeline are built for specific datasets and are therefo
 
 Inaccuracies in the grey matter mask may arise due to the presence of white matter pathology. If T2 FLAIR images are available in your dataset, the pipeline can use outputs of white matter lesion classification (FSL’s BIANCA) to exclude any misclassified voxels from the grey matter mask and add them back to the white matter mask.
 
-<br>
 
 ### Cam-CAN
 
@@ -29,8 +28,8 @@ Some datasets include reverse phase-encoded B0 dMRI images for estimating the fi
 Currently, task-based fMRI data are minimally preprocessed but not further analyzed. Support for this tfMRI processing will be added to the main branch in the near future. 
 
 
-
+<br> 
 
 ## Unsupported Features
 
-Currently, our pipeline does not support [bb_QC_COG](https://github.com/McIntosh-Lab/tvb-ukbb/discussions/154).
+Currently, our pipeline does not support UKBB's [bb_QC_COG](https://github.com/McIntosh-Lab/tvb-ukbb/discussions/154), or voxel-based morphometry (VBM). Any related outputs should not be used.
