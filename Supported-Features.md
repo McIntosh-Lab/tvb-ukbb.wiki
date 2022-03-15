@@ -32,4 +32,4 @@ Currently, task-based fMRI data are minimally preprocessed but not further analy
 
 ## Unsupported Features
 
-Currently, our pipeline does not support UKBB's [bb_QC_COG](https://github.com/McIntosh-Lab/tvb-ukbb/discussions/154), or voxel-based morphometry (VBM). Any related outputs should not be used.
+Currently, our pipeline does not support UKBB's [bb_QC_COG](https://github.com/McIntosh-Lab/tvb-ukbb/discussions/154), or voxel-based morphometry (VBM). Any related outputs should not be used as is.
