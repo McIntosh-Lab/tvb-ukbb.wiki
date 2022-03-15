@@ -1,6 +1,6 @@
 You will likely need to modify some of the following variables in [init_vars](https://github.com/McIntosh-Lab/tvb-ukbb/blob/main/init_vars) prior to running the pipeline:
 
-* FSLDIR
+* FSLDIR - installation directory for FSL
 
 * FSLGECUDAQ
 
