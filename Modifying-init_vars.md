@@ -1,6 +1,6 @@
 You will likely need to modify some of the following variables in [init_vars](https://github.com/McIntosh-Lab/tvb-ukbb/blob/main/init_vars) prior to running the pipeline:
 
-* FSLDIR - Installation directory for FSL
+* FSLDIR - Installation directory for FSL. Do not change if you are using our Singularity image.
 
 * FSLGECUDAQ
 
@@ -10,17 +10,17 @@ You will likely need to modify some of the following variables in [init_vars](ht
 
 * QUEUE_MAX_MEM
 
-* SUBJECT_AGE_LIST - Full file path to a tab-separated values file (tsv), with each row containing a subject name (e.g. sub-102934) followed by their age in years.  
+* SUBJECT_AGE_LIST - File path to a tab-separated values file (tsv), with each row containing a subject name (e.g. sub-102934) followed by their age in years.  
 
-* AGE_SPECIFIC_TEMPLATE_LIST - 
+* AGE_SPECIFIC_TEMPLATE_LIST - File path to a tsv file, containing subject age deciles along with corresponding filenames for age-specific brain template images and fast prior images. Follow the format used [here](https://github.com/McIntosh-Lab/tvb-ukbb/blob/Cam-CAN/bb_structural_pipeline/FAST_age_spec/age_specific_templates.tsv)
 
-* SOFTDIR
+* SOFTDIR - Installation directory for tvb-pipeline. Do not change if you are using our Singularity image.
 
-* MCROOT
+* MCROOT - Installation directory for MATLAB. Do not change if you are using our Singularity image.
 
-* R_LIBS - Installation directory for R libraries.
+* R_LIBS - Installation directory for R libraries. Do not change if you are using our Singularity image.
 
-* R_DIR - Installation directory for R.
+* R_DIR - Installation directory for R. Do not change if you are using our Singularity image.
 
 * PARC_IMG - File path to parcellation image.
 
