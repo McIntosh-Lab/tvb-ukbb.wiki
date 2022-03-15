@@ -1,7 +1,8 @@
+# Dataset Specific Features
+
 Certain features of the pipeline are built for specific datasets and are therefore only supported in specific branches of the pipeline.
 
 <br>
-
 
 ## ADNI3
 
@@ -29,3 +30,8 @@ Some datasets include reverse phase-encoded B0 dMRI images for estimating the fi
 Currently, task-based fMRI data are minimally preprocessed but not further analyzed. Support for this tfMRI processing will be added to the main branch in the near future. 
 
 
+
+
+# Unsupported Features
+
+Currently, our pipeline does not support [bb_QC_COG](https://github.com/McIntosh-Lab/tvb-ukbb/discussions/154).
