@@ -1,4 +1,4 @@
-You will likely need to modify some of the following variables in [init_vars](https://github.com/McIntosh-Lab/tvb-ukbb/blob/main/init_vars) prior to running the pipeline:
+You will likely need to modify some of the following variables in [init_vars](https://github.com/McIntosh-Lab/tvb-ukbb/blob/main/init_vars) prior to running the pipeline. Some variables may or may not be present in init_vars depending on the branch.
 
 * FSLDIR - Installation directory for FSL. Do not change if you are using our Singularity image.
 
