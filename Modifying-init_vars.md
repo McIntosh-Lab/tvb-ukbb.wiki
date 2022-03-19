@@ -2,13 +2,13 @@ You will likely need to modify some of the following variables in [init_vars](ht
 
  `FSLDIR` - Installation directory for FSL. Do not change if you are using our Singularity image.
 
- FSLGECUDAQ
+ `FSLGECUDAQ`
 
- QUEUE_STANDARD
+ `QUEUE_STANDARD`
 
- QUEUE_MORE_MEM
+ `QUEUE_MORE_MEM`
 
- QUEUE_MAX_MEM
+ `QUEUE_MAX_MEM`
 
  `SUBJECT_AGE_LIST` - File path to a tab-separated values file (tsv), with each row containing a subject name (e.g. sub-102934) followed by their age in years.  
 
