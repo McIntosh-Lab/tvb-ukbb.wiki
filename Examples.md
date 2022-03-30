@@ -1,1 +1,0 @@
-Example ADNI3 and CAM-Can inputs, pipeline options, and outputs.
