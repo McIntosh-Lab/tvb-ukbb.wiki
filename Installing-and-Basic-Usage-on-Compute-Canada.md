@@ -23,6 +23,9 @@ Install [`git-lfs`](https://git-lfs.github.com/) so large files from the reposit
     module load git-lfs
     git lfs install
 
+`module load git-lfs` should be run every time you start a new session and want to pull changes from the repository.
+
+
 ### Download the TVB-UKBB pipeline
 
 Note: the container doesn't have the repository installed into it since the container is read-only, so you have to have your own copy of the pipeline installed. Clone the git repository to wherever convenient:
