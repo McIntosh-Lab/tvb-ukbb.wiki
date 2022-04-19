@@ -12,6 +12,7 @@
   * [Customizing the pipeline to your dataset](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Customizing-the-Pipeline)
     * [Modifying init_vars](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Modifying-init_vars)
     * [Supported Features](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Supported-Features)
+    * [Modifying `bb_file_manager.py` to capture input files](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Modifying-bb_file_manager.py-to-capture-input-files)
     * [Modifying IDP Generation](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Modifying-IDP-Generation)
     * [Modifying QC Generation](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Modifying-QC-Generation)
   * [Outputs](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Outputs)
