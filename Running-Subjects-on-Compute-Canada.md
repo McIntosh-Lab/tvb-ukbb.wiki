@@ -4,9 +4,6 @@ This page contains instructions for running subjects through the TVB-UKBB pipeli
 
 ## Loading the Singularity Image
 ```
-mkdir -p /home/$USER/.local/easybuild/modules/2020/Core/freesurfer
-cp <path/to/7.1.0.lua> /home/$USER/.local/easybuild/modules/2020/Core/freesurfer/
-salloc --time=1:0:0 --ntasks=4 --mem=16G --nodes=1 --gres=gpu:1 --account=<account_name>
 module load StdEnv/2020 gcc/9.3.0 afni/20.3.05 freesurfer/7.1.0 
 module load singularity
 ```
@@ -14,48 +11,22 @@ module load singularity
 ## Submitting a Single Subject
 
 Once the Singularity Image has been loaded, there are three options for submitting a single subject:
-1. [Running `bb_pipeline.py` from inside the Singularity Image](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Running-Subjects-on-Compute-Canada#running-bb_pipelinepy-from-inside-the-singularity-image)
+1. [Running `submit_subject.sh`](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Running-Subjects-on-Compute-Canada#running-submit_subjectsh)
 2. [Running `singularity run`](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Running-Subjects-on-Compute-Canada#running-singularity-run)
-3. [Running `submit_subject.sh`](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Running-Subjects-on-Compute-Canada#running-submit_subjectsh)
-<br>
-
-### Running `bb_pipeline.py` from inside the Singularity Image
-
-Enter the Singularity Shell:
-```
-singularity shell --nv -B /scratch -B /cvmfs -B /project -B ~/.Xauthority <path/to/singularity/image/file>
-```
-
-Initialize environment variables with:
-```
-. <path/to/tvb-ukbb/init_vars>
-```
-
-`cd` to the directory containing your subject directory (e.g. subject directory named `<subjDir>`. **<subjDir> must be the name of the subject's directory only - not the file path to that directory**).
-
-Run the subject with
-```
-python <path/to/tvb-ukbb>/bb_pipeline_tools/bb_pipeline.py <subjDir>
-```
+3. [Running `bb_pipeline.py` from inside the Singularity Image](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Running-Subjects-on-Compute-Canada#running-bb_pipelinepy-from-inside-the-singularity-image)
 
 <br>
 
-### Running `singularity run`
+### 1) Running `submit_subject.sh`
 
-```
-singularity run --nv -B /scratch -B /cvmfs -B /project <path/to/singularity/image/file> <subjDir> <path/to/tvb-ukbb/>
-```
-
-<br>
-
-### Running `submit_subject.sh`
+See below for sample `submit_subject.sh` script.
 
 ```	
 cd <path/to/dir/containing/subjects>
 sbatch -J <subject> <path/to/submit_subject.sh> <subjDir>
 ```
 
-Here is an example `submit_subject.sh` script:
+Here is an example `submit_subject.sh` script (modify file paths accordingly):
 ```
 #!/bin/bash
 #SBATCH --account=<account_name>
@@ -74,5 +45,55 @@ singularity run --nv -B /scratch -B /cvmfs -B /project <path/to/singularity/imag
 
 <br>
 
+<br>
+
+### 2) Running `singularity run`
+
+```
+singularity run --nv -B /scratch -B /cvmfs -B /project <path/to/singularity/image/file> <subjDir> <path/to/tvb-ukbb/>
+```
+
+<br>
+
+### 3) Running `bb_pipeline.py` from inside the Singularity Image
+
+Enter the Singularity Shell:
+```
+singularity shell --nv -B /scratch -B /cvmfs -B /project -B ~/.Xauthority <path/to/singularity/image/file>
+```
+
+Initialize environment variables with:
+```
+. <path/to/tvb-ukbb/init_vars>
+```
+
+`cd` to the directory containing your subject directory (e.g. subject directory named `<subjDir>`. **`<subjDir>` must be the name of the subject's directory only - not the full file path to that directory**).
+
+Run the subject with
+```
+python <path/to/tvb-ukbb>/bb_pipeline_tools/bb_pipeline.py <subjDir>
+```
+
+<br>
+
+
 ## Batching Multiple Subjects
 
+Your best bet for submitting multiple subjects is to use a combination of some sort of for-loop and approach 1), the `submit_subject.sh` script. A script like this:
+
+
+```
+#!/bin/bash
+#
+#  This script submits all subject_list.txt subs in the current working directory to be run.
+#
+#  Usage:   ./batch_subjs.sh  <path>/<to>/subject_list.txt
+#  
+#
+
+while IFS= read -r subjname; do
+	sbatch -J $subjname /<path>/<to>/submission_scripts/submit_subject.sh $subjname		#TO BE MODIFIED BY USER
+done < "$1"
+```
+
+would allow you to iterate over a .txt file containing one subject name per line and submit each subject. Be sure that the Singularity container and pipeline command parameters are set correctly.
