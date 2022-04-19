@@ -7,11 +7,14 @@ Currently, gradient distortion correction, NODDI,  AUTOPTX, task fMRI and suscep
 
 
 ## init_vars file
+`init_vars` is the file where most of the model configuration is specified and instantiated as BASH environment variables prior to execution. For more information on customizing and configuring `init_vars`, visit the [Modifying init_vars wiki page](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Modifying-init_vars).
 
 ## Parcellations
 You may use any brain parcellation you wish with the TVB-UKBB pipeline. Your parcellation should be a NIFTI image of gray matter ROIs specified on FSL's MNI152 1mm template and placed in `/templates/parcellations`. A tab-separated look-up table with ROI label intensities and ROI names must also be provided in the same directory. Both the parcellation and look-up table should be referenced appropriately in the `init_vars` file.
 
 If you also wish to compute the temporal signal-to-noise ratio of highly susceptible areas separately from the rest of the brain (part of the IDP pipeline), you must also provide a mask of those areas and place it in `/templates/parcellations`. Its filename must also be specified in the `init_vars` file. This mask is typically created using some subset of ROIs from the parcellation image.
+
+You may also want to run the pipeline on an already processed subject using a different parcellation. In that case, check out the page on running the reparcellation script.
 
 ## .RData Training File
 FIX works best with a trained-weights (.RData) file that is specific to your dataset. Steps for creating one are described in the FIX User Guide [here](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FIX/UserGuide#Training_datasets).
