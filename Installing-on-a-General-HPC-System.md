@@ -70,6 +70,11 @@ Once in the shell, source your `init_vars` file:
 
 Now you can run parts of the pipeline individually or use the environment interactively.
 
+Next Steps
+-----
+
+[Visit this page](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Running-Subjects-on-a-general-HPC-cluster) for instructions for running a subject on Compute Canada.
+
 ## HPC Notes
 
 If you'd like to see how our configuration looks for our HPC setup on Compute Canada, check out the [Compute Canada installation](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Installing-and-Basic-Usage-on-Compute-Canada) and usage page.
