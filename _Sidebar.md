@@ -3,7 +3,7 @@
 * [User Guide](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/User-Guide)
   * [Installation](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Installation)
     * [General HPC Installation and Usage](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/General-HPC-Installation-and-Usage)
-    * [Installing and Basic Usage on Compute Canada](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Installing-and-Basic-Usage-on-Compute-Canada)
+    * [Installing on Compute Canada](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Installing-on-Compute-Canada)
     * [Installing on SGE](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Installing-on-SGE)
   * [Basic Usage](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Basic-Usage)
     * [Running Subjects on Compute Canada](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Running-Subjects-on-Compute-Canada)
