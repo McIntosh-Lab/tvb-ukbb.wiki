@@ -72,34 +72,9 @@ FreeSurfer has a shared installation for McIntosh Lab members. If you're not a M
 And that's it.
 
 
-## Usage
-
-Before running a subject, run the following line so all the extra dependencies are loaded:
-
-    module load singularity StdEnv/2020 gcc/9.3.0 afni/20.3.05 freesurfer/7.1.0 ants/2.3.5
-
-
-### Running a subject
-
-To try out the container on a subject, (modify and) try the following:
-
-    cd /path/to/subs
-
-    singularity run --nv -B /home /path/to/tvb-ukbb_latest.sif subject_dir /path/to/tvb-ukbb
-
-### Using an interactive session
-
-To run an interactive session using the container, (modify and) try the following:
-
-    singularity shell --nv -B /home /path/to/tvb-ukbb_latest.sif
-
-Once in the shell, source your `init_vars` file:
-
-    . /path/to/tvb-ukbb/init_vars
-
-Now you can run parts of the pipeline individually or use the environment interactively.
-
 Next Steps
 -----
+
+[Visit this page](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Running-Subjects-on-Compute-Canada) for instructions for running a subject on Compute Canada.
 
 Details and instructions for customizing the pipeline to acquisitions can be found in [Customizing the Pipeline](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Customizing-the-Pipeline).
