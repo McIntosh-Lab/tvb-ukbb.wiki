@@ -43,11 +43,14 @@ singularity run --nv -B /scratch -B /cvmfs -B /project <path/to/singularity/imag
 
 ```
 
+Note: the TVB-UKBB pipeline requires a P100-type GPU to properly run the CUDA-enabled versions of BEDPOSTX, PROBTRACKX, and EDDY. These are upstream requirements due to the way these FSL libraries are implemented. Please check your Compute Canada node's available systems and their specifications to see if these are available. If they aren't, consider using the batched CPU version instead or switching to a node that fits these requirements.
+
 <br>
 
 <br>
 
 ### 2) Running `singularity run`
+This method allows you to directly execute the container on a subject without using SLURM. This will run on the machine you're logged into so be careful if you're just on a login node.
 
 ```
 singularity run --nv -B /scratch -B /cvmfs -B /project <path/to/singularity/image/file> <subjDir> <path/to/tvb-ukbb/>
@@ -56,6 +59,8 @@ singularity run --nv -B /scratch -B /cvmfs -B /project <path/to/singularity/imag
 <br>
 
 ### 3) Running `bb_pipeline.py` from inside the Singularity Image
+This method creates an interactive session where you execute the container as a terminal. From inside the container you can run subjects, test out changes, etc. Interactive mode will likely not complete a full subject if you're running it in a timed live allocation, so keep this in mind.
+
 
 Enter the Singularity Shell:
 ```
