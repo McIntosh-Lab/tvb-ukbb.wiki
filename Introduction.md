@@ -10,7 +10,7 @@ The TVB implementation includes the addition of a user-provided parcellation for
 [TheVirtualBrain](https://thevirtualbrain.org/tvb/zwei) (TVB) is an open source software platform for simulating brain dynamics. The outputs from the TVB-UKBB MRI pipeline can be directly inputted into TVB for connectome-based modelling. 
 
 ## Use Cases
-The TVB-UKBB Pipeline works out-of-the-box with the Cam-CAN, ADNI3, and POND datasets. Datasets that use similar imaging protocols as one of these supported datasets is likely to work with no or few modifications. The pipeline currently works with multi-modal MRI data and will support MEG in the future.
+ The TVB-UKBB Pipeline works out-of-the-box with the [Cam-CAN](https://www.cam-can.org/) and [ADNI3](https://adni.loni.usc.edu/adni-3/ datasets). It is also likely to continue to work with the UK Biobank dataset, but this remains untested. Datasets that use similar imaging protocols as one of our supported datasets is likely to work with few modifications. 
 
 Currently, gradient distortion correction, TOPUP distortion correction, NODDI,  AUTOPTX, task fMRI and susceptibility-weighted imaging processing from the original UKBiobank pipeline are either not implemented or remain untested.
 
