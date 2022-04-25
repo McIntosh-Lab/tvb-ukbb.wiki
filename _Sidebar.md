@@ -6,6 +6,7 @@
     * [Functional Pipeline](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Functional)
     * [Diffusion Pipeline](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Diffusion)
     * [QC Pipeline](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Quality-Control)
+    * [Image-Derived Phenotypes (IDPs)](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Image-Derived-Phenotypes-(IDPs))
   * [Installation](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Installation)
     * [Installation on a General HPC/non-HPC System](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Installing-on-a-General-HPC-System)
     * [Installing on Compute Canada](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Installing-on-Compute-Canada)
