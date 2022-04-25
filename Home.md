@@ -9,7 +9,7 @@ To search for content in our codebase, wiki, or discussions, enter the following
 
 `repo:McIntosh-Lab-RRI/tvb-ukbb <content_keywords>`
 
-Here's an outline of the available pages:
+## Wiki Outline
 
 * [Home](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Home)
 * [Introduction](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Introduction)
