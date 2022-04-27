@@ -1,6 +1,6 @@
 
 
-This page contains instructions for running subjects through the TVB-UKBB pipeline on Sun Grid Engine (SGE) systems.
+This page contains instructions for running subjects through the TVB-UKBB pipeline on Sun Grid Engine (SGE) systems. Note that you will likely need to [customize the pipeline to your dataset](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Customizing-the-Pipeline).
 
 
 ## Running
