@@ -1,10 +1,12 @@
+## Welcome
 Welcome to the `tvb-ukbb` wiki! This is the knowledge base for the TVB-UKBB Pipeline.
 
 This code supports the submitted paper "**A robust modular automated neuroimaging pipeline for model inputs to TheVirtualBrain**" by Noah Frazier-Logue, Justin Wang, Zheng Wang, Devin Sodums, Anisha Khosla, Alexandria Samson, Anthony R. McIntosh, and Kelly Shen.
 
-See here for the paper preprint: https://doi.org/10.1101/2022.02.24.481836
+## Paper
+See here for the paper preprint: [A robust modular automated neuroimaging pipeline for model inputs to TheVirtualBrain](https://doi.org/10.1101/2022.02.24.481836)
 
-
+## Searching the Wiki
 To search for content in our codebase, wiki, or discussions, enter the following in the GitHub search bar:
 
 `repo:McIntosh-Lab-RRI/tvb-ukbb <content_keywords>`
