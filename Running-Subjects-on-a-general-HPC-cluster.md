@@ -1,4 +1,4 @@
-These instructions are a stripped-down version of the [Running Subjects on Compute Canada](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Running-Subjects-on-Compute-Canada) instructions. It may be helpful to have a look at that page for inspiration on configuring the pipeline for your HPC system.
+These instructions are a stripped-down version of the [Running Subjects on Compute Canada](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Running-Subjects-on-Compute-Canada) instructions. It may be helpful to have a look at that page for inspiration on configuring the pipeline for your HPC system. Note that you will likely need to [customize the pipeline to your dataset](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Customizing-the-Pipeline).
 
 
 ## Loading the Dependencies and Singularity Image
