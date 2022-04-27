@@ -1,5 +1,5 @@
 
-This page contains instructions for installing the TVB-UKBB pipeline for users using Compute Canada.
+This page contains instructions for installing the TVB-UKBB pipeline for users using Compute Canada. Note that you will likely need to [customize the pipeline to your dataset](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Customizing-the-Pipeline).
 
 ## Notes
 
