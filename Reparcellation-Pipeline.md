@@ -6,7 +6,7 @@ Instead of re-running the entire pipeline and needlessly repeating non-parcellat
 
 Running a subject through the reparcellation pipeline is almost the same as running the subject through the regular pipeline. See [Basic Usage](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Basic-Usage). The only change is that `init_vars` needs the following updates:
 
-* `PARC_NAME` to your desired parcellation name. Note that parcellation-specific output files will be appended with this PARC_NAME.
+* `PARC_NAME` to your desired parcellation name. Note that parcellation-specific output files will be appended with this parcellation name.
 * `PARC_LUT` to your desired parcellation lookup table.
 * `PARC_IMG` to your desired parcellation image.
 * `PARCELLATE` to `true`
