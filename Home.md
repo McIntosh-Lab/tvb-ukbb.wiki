@@ -32,6 +32,7 @@ To search for content in our codebase, wiki, or discussions, enter the following
     * [Modifying QC Generation](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Modifying-QC-Generation)
   * [Outputs](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Outputs)
   * [Miscellaneous Tools](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Miscellaneous-Tools)
+    * [Reprcellation Pipeline](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Reparcellation-Pipeline)
 * [FAQ](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/FAQ)
 
 ***
