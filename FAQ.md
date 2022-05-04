@@ -2,7 +2,7 @@ This page contains frequently asked questions and common mistakes.
 
 * [Why does FIX (FMRIB's ICA-based Xnoiseifier) perform poorly?](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/FAQ/_edit#why-does-fix-fmribs-ica-based-xnoiseifier-perform-poorly)
 * [Which parcellation should I use?](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/FAQ#question-2)
-* [Can I use the structural connectivity matrices as-is?]
+* [Can I use the structural connectivity matrices as-is?](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/FAQ#can-i-use-the-structural-connectivity-matrices-as-is)
 * [Looking for more help?](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/FAQ/_edit#looking-for-more-help)
 
 ## Why does FIX (FMRIB's ICA-based Xnoiseifier) perform poorly?
