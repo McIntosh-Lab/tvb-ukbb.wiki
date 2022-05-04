@@ -2,6 +2,7 @@ This page contains frequently asked questions and common mistakes.
 
 * [Why does FIX (FMRIB's ICA-based Xnoiseifier) perform poorly?](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/FAQ/_edit#why-does-fix-fmribs-ica-based-xnoiseifier-perform-poorly)
 * [Which parcellation should I use?](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/FAQ#question-2)
+* [Can I use the structural connectivity matrices as-is?]
 * [Looking for more help?](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/FAQ/_edit#looking-for-more-help)
 
 ## Why does FIX (FMRIB's ICA-based Xnoiseifier) perform poorly?
@@ -9,6 +10,9 @@ FIX performance will depend on the training dataset. In our repository, we inclu
 
 ## Which parcellation should I use?
 The choice of parcellation depends on your research question as well as the modality and acquisition parameters of the data you have. We provide a few parcellations in our repository but you can use any parcellation you wish. More details on implementing your own parcellation can be found [here](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Customizing-the-Pipeline#parcellations).
+
+## Can I use the structural connectivity matrices as-is?
+Although the pipeline outputs are directly compatible with TheVirtualBrain, we remind users that probabilistic tractography is prone to generating spurious connections. Other than symmetrizing both the weights and tract lengths matrices, no other post-processing is performed on the structural connectivity outputs. We encourage users to consider thresholding their matrices, and we leave it up to individual users to choose the thresholding method best suited for their needs.
 
 ## Looking for more help?
 If you haven't been able to find the answer to your question in the wiki or in the FAQ, you may post a question in the Discussions section [here](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/discussions).
