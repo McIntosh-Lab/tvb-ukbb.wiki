@@ -5,4 +5,4 @@ The pipeline generates TVB-ready outputs in the form of a .zip file, which conta
 * functional_connectivity.txt: Pearson correlation coefficient of resting-state BOLD-fMRI ROI responses
 * centres.txt: ROI centroids and labels
 
-_Note: Structural connectivity matrices are symmetrized but otherwise untouched. It is recommended that users additionally threshold their structural connectivity matrices according to their needs._
+_Note: Structural connectivity (weights and tract lengths) matrices are symmetrized but otherwise untouched. It is recommended that users additionally threshold their structural connectivity matrices according to their needs._
