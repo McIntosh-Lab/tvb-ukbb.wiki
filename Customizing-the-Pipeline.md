@@ -24,8 +24,8 @@ FIX works best with a trained-weights (.RData) file that is specific to your dat
 Your .RData file should be placed in `bb_functional_pipeline/bb_fix_dir/training_files` and referenced appropriately in the `init_vars` file.
 
 ## Age-specific Templates
+Currently, age-specific priors are used in the `Cam-CAN` branch for tissue segmentation. In this implementation, a tab-separated file containing subject IDs and ages must be specified.
 
-### Subject Ages
 
 ## BIDS-Compliant Outputs
 
