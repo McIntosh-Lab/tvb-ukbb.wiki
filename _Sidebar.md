@@ -19,6 +19,7 @@
     * [Modifying QC Generation](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Modifying-QC-Generation)
   * [Inputs](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Inputs)
   * [Outputs](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Outputs)
+  * [Running a sample subject](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Running-a-sample-subject)
   * [Miscellaneous Tools](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Miscellaneous-Tools)
     * [Reparcellation Tool](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Reparcellation-Tool)
 * [FAQ](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/FAQ)
