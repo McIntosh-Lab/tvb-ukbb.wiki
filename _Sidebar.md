@@ -17,6 +17,7 @@
     * [Modifying `bb_file_manager.py` to capture input files](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Modifying-bb_file_manager.py-to-capture-input-files)
     * [Modifying IDP Generation](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Modifying-IDP-Generation)
     * [Modifying QC Generation](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Modifying-QC-Generation)
+  * [Inputs](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Inputs)
   * [Outputs](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Outputs)
   * [Miscellaneous Tools](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Miscellaneous-Tools)
     * [Reparcellation Tool](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Reparcellation-Tool)
