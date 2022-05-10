@@ -1,13 +1,5 @@
 Information about miscellaneous tools of the pipeline.
 
-## QC_tar.sh
-
-
-## tvb_merge_dwi_rawdata.sh
-
-
-## bb_UKBB_to_BIDS_converter.py
-
 ## Reparcellation Tool
 
 The TVB-UKBB pipeline generates multiple parcellation-specific outputs during the regular processing of a dataset. Users may choose to process the same subject with multiple different parcellations.
