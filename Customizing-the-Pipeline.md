@@ -26,7 +26,7 @@ Your .RData file should be placed in `bb_functional_pipeline/bb_fix_dir/training
 ## Age-specific Templates
 Age-specific priors are used in the `Cam-CAN` branch in order to address inaccuracies in tissue segmentation. See [Age-Specific Segmentation](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Supported-Features#age-specific-segmentation) for details.
 
-Users must provide a tab-separated values (tsv) file containing subject IDs and ages. `SUBJECT_AGE_LIST` in `init_vars` must point to this file. A sample subject age list file can be found in [bb_structural_pipeline/FAST_age_spec/sample_subject_age_file.tsv](https://github.com/McIntosh-Lab/tvb-ukbb/blob/Cam-CAN_dev/bb_structural_pipeline/FAST_age_spec/sample_subject_age_file.tsv). 
+Users must provide a tab-separated values (tsv) file containing subject IDs and ages. `SUBJECT_AGE_LIST` in `init_vars` must point to this file. A sample subject age list file can be found in [`bb_structural_pipeline/FAST_age_spec/sample_subject_age_file.tsv`](https://github.com/McIntosh-Lab/tvb-ukbb/blob/Cam-CAN_dev/bb_structural_pipeline/FAST_age_spec/sample_subject_age_file.tsv). 
 
 
 ## Image-Derived Phenotypes (IDPs)
