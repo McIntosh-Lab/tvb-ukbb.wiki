@@ -28,9 +28,6 @@ Age-specific priors are used in the `Cam-CAN` branch in order to address inaccur
 
 Users must provide a tab-separated values (tsv) file containing subject IDs and ages. `SUBJECT_AGE_LIST` in `init_vars` must point to this file. A sample subject age list file can be found in [](). 
 
-Additionally, users may choose to provide their own age-specific priors. These locations of these priors must be recorded in the tsv pointed to by `AGE_SPECIFIC_TEMPLATE_LIST` in `init_vars`, currently found [here](https://github.com/McIntosh-Lab/tvb-ukbb/blob/Cam-CAN_dev/bb_structural_pipeline/FAST_age_spec/age_specific_templates.tsv).
-
-
 
 ## Image-Derived Phenotypes (IDPs)
 Image-Derived Phenotypes are quantitative metrics generated from various processing steps throughout the pipeline. These IDPs can be found in text files from the `IDP_files_<parcellation name>` directory within each processed subject directory. Especially important IDPs are featured in the QC Report. 
