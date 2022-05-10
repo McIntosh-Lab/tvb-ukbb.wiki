@@ -1,4 +1,3 @@
-See [overview of QC](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Quality-Control) first.
 
 ## Changing QC
 This may be different from changing just the QC Report.
