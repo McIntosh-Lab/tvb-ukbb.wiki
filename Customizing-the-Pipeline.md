@@ -5,9 +5,12 @@ Parameter settings for processing toolboxes need to be customized to the acquisi
 
 Currently, gradient distortion correction, NODDI,  AUTOPTX, task fMRI and susceptibility-weighted imaging processing from the original UKBiobank pipeline are either not implemented or remain untested.
 
+<br>
 
 ## init_vars file
 `init_vars` is the file where most of the model configuration is specified and instantiated as BASH environment variables prior to execution. For more information on customizing and configuring `init_vars`, visit the [Modifying init_vars wiki page](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Modifying-init_vars).
+
+<br>
 
 ## Parcellations
 We provide some parcellations in `/templates/parcellations` but you may use any brain parcellation you wish with the TVB-UKBB pipeline. Your parcellation should be a NIFTI image of gray matter ROIs specified on FSL's MNI152 1mm template and placed in `/templates/parcellations`. A tab-separated look-up table with ROI label intensities and ROI names must also be provided in the same directory. Both the parcellation and look-up table should be referenced appropriately in the `init_vars` file.
@@ -16,6 +19,8 @@ If you also wish to compute the temporal signal-to-noise ratio of highly suscept
 
 You may also want to run the pipeline on an already processed subject using a different parcellation. In that case, check out the page on running the reparcellation script.
 
+<br>
+
 ## .RData Training File
 FIX works best with a trained-weights (.RData) file that is specific to your dataset. Steps for creating one are described in the FIX User Guide [here](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FIX/UserGuide#Training_datasets).
 
@@ -23,16 +28,22 @@ FIX works best with a trained-weights (.RData) file that is specific to your dat
 
 Your .RData file should be placed in `bb_functional_pipeline/bb_fix_dir/training_files` and referenced appropriately in the `init_vars` file in the line `export TRAINING_FILE=`.
 
+<br>
+
 ## Age-specific Templates
 Age-specific priors are used in the `Cam-CAN` branch in order to address inaccuracies in tissue segmentation. See [Age-Specific Segmentation](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Supported-Features#age-specific-segmentation) for details.
 
 Users must provide a tab-separated values (tsv) file containing subject IDs and ages. `SUBJECT_AGE_LIST` in `init_vars` must point to this file. A sample subject age list file can be found in [`bb_structural_pipeline/FAST_age_spec/sample_subject_age_file.tsv`](https://github.com/McIntosh-Lab/tvb-ukbb/blob/Cam-CAN_dev/bb_structural_pipeline/FAST_age_spec/sample_subject_age_file.tsv). 
 
 
+<br>
+
 ## Image-Derived Phenotypes (IDPs)
 Image-Derived Phenotypes are quantitative metrics generated from various processing steps throughout the pipeline. These IDPs can be found in text files from the `IDP_files_<parcellation name>` directory within each processed subject directory. Especially important IDPs are featured in the QC Report. 
 
 Users may choose to generate new IDPs, set a range of acceptable values for each IDP, and specify IDPs to be included in the QC Report. See [Modifying IDP Generation](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Modifying-IDP-Generation). 
+
+<br>
 
 
 ## Quality Control (QC) Report
