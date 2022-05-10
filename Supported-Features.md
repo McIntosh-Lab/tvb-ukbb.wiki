@@ -8,7 +8,7 @@ Certain features of the pipeline are built for specific datasets and are therefo
 
 #### Age-specific segmentation
 
-Inaccuracies in the grey matter mask may arise due to the presence of white matter pathology. If T2 FLAIR images are not available in your dataset, age-specific segmentation can be used to address these inaccuracies. Age-specific image classes are used as tissue priors for each subject's grey matter segmentation.
+Inaccuracies in the grey matter mask may arise due to the presence of white matter pathology. If T2 FLAIR images are not available in your dataset, age-specific segmentation can be used to address these inaccuracies. Age-specific image classes are used as tissue priors for each subject's grey matter segmentation. Subject ages must be provided to the pipeline. See [Customizing the Pipeline](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Customizing-the-Pipeline#age-specific-templates) for details.
 
 
 
