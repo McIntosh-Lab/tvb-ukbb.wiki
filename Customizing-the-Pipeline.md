@@ -24,7 +24,13 @@ FIX works best with a trained-weights (.RData) file that is specific to your dat
 Your .RData file should be placed in `bb_functional_pipeline/bb_fix_dir/training_files` and referenced appropriately in the `init_vars` file in the line `export TRAINING_FILE=`.
 
 ## Age-specific Templates
-Age-specific priors are used in the `Cam-CAN` branch in order to address inaccuracies in tissue segmentation. Users must provide a tab-separated values file containing subject IDs and ages. `SUBJECT_AGE_LIST` in `init_vars` must point to this file. A sample subject age list file can be found in [](). See [Age-Specific Segmentation](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Supported-Features#age-specific-segmentation) for details.
+Age-specific priors are used in the `Cam-CAN` branch in order to address inaccuracies in tissue segmentation. See [Age-Specific Segmentation](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Supported-Features#age-specific-segmentation) for details.
+
+Users must provide a tab-separated values file containing subject IDs and ages. `SUBJECT_AGE_LIST` in `init_vars` must point to this file. A sample subject age list file can be found in [](). 
+
+Additionally, users may choose to provide their own age-specific priors (which they must point to in their `AGE_SPECIFIC_TEMPLATE_LIST`, currently found [here](blob/Cam-CAN_dev/bb_structural_pipeline/FAST_age_spec/age_specific_templates.tsv)
+
+
 
 ## Image-Derived Phenotypes (IDPs)
 Image-Derived Phenotypes are quantitative metrics generated from various processing steps throughout the pipeline. These IDPs can be found in text files from the `IDP_files_<parcellation name>` directory within each processed subject directory. Especially important IDPs are featured in the QC Report. 
