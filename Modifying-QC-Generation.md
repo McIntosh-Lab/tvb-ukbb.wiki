@@ -15,7 +15,7 @@ Lightbox overlays features two images, one or more on top (overlays) and one on 
 
 ![Overlay Image with Lightbox](https://github.com/McIntosh-Lab/tvb-ukbb/blob/amsterdam/sample_subjects/amsterdam/sub-0001/sub-0001_QC/QC_TVBSchaeferTian420/images/T1_extraction_masked/sub-0001_T1_extraction_masked_coronal.png?raw=true)
 
-Lightbox overlays are generated with `tvb-ukbb/tvb_bb_QC/lightbox.sh`
+Lightbox overlays are generated with `tvb-ukbb/tvb_bb_QC/lightbox.sh`. This generates three images, one from each orientation.
 
 ```
 -o   <overlay_filepath>               full filepath to overlay image  
@@ -42,7 +42,7 @@ Orthographic appended images provide the same type of overlay as Lightbox images
 
 ![Subcort Image with Ortho Appended](https://github.com/McIntosh-Lab/tvb-ukbb/blob/amsterdam/sample_subjects/amsterdam/sub-0001/sub-0001_QC/QC_TVBSchaeferTian420/images/T1_segmentation_labelled_subcort_GM/sub-0001_T1_segmentation_labelled_subcort_GM_sagittal_appended.png?raw=true)
 
-Orthographic appended images are generated with `tvb-ukbb/tvb_bb_QC/ortho_appended.sh`
+Orthographic appended images are generated with `tvb-ukbb/tvb_bb_QC/ortho_appended.sh`. This generates three images, one from each orientation.
 
 
 ```
@@ -63,10 +63,10 @@ Orthographic appended images are generated with `tvb-ukbb/tvb_bb_QC/ortho_append
 -X   <x_zoom>                         float for x-axis zoom
 -Y   <y_zoom>                         float for y-axis zoom
 -Z   <z_zoom>                         float for z-axis zoom
--u   <x_centre> 						  float coordinates for centre of x-axis image (e.g. "0.05045 -0.11195")
--v   <y_centre> 						  float coordinates for centre of x-axis image (e.g. "0.05045 -0.11195")
--w   <z_centre> 						  float coordinates for centre of x-axis image (e.g. "0.05045 -0.11195")
--O   <orientation> 						  int (0,1,2) to generate only one image from one orientation instead of default three images of three orientations (0 - saggital, 1 - coronal, 2 - axial)
+-u   <x_centre> 		      float coordinates for centre of x-axis image (e.g. "0.05045 -0.11195")
+-v   <y_centre> 		      float coordinates for centre of x-axis image (e.g. "0.05045 -0.11195")
+-w   <z_centre> 		      float coordinates for centre of x-axis image (e.g. "0.05045 -0.11195")
+-O   <orientation> 		      int (0,1,2) to generate only one image from one orientation instead of default three images of three orientations (0 - saggital, 1 - coronal, 2 - axial)
 ```
 
 <br>
@@ -78,7 +78,7 @@ Edge images are also similar to Lightbox images, but with the overlaid image ren
 
 ![Registration Image with Edges](https://github.com/McIntosh-Lab/tvb-ukbb/blob/amsterdam/sample_subjects/amsterdam/sub-0001/sub-0001_QC/QC_TVBSchaeferTian420/images/T1_registration/order1_sub-0001_T1_registration_axial_appended.png?raw=true)
 
-Edge images are generated with `tvb-ukbb/tvb_bb_QC/edges.sh`
+Edge images are generated with `tvb-ukbb/tvb_bb_QC/edges.sh`. This generates six images, two from each orientation (underlay and overlay are switched between these two).
 
 
 ```
