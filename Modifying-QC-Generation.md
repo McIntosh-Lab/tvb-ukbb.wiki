@@ -17,19 +17,19 @@ Lightbox overlays features two images, one or more on top (overlays) and one on 
 ![Overlay Image with Lightbox](https://github.com/McIntosh-Lab/tvb-ukbb/blob/amsterdam/sample_subjects/amsterdam/sub-0001/sub-0001_QC/QC_TVBSchaeferTian420/images/T1_extraction_masked/sub-0001_T1_extraction_masked_coronal.png?raw=true)
 
 
- -o <overlay_filepath>
- -p <overlay_cmap>
- -a <overlay_alpha_value>
- -j <overlay_label_or_volume>
- -s <second_overlay_filepath>
- -h <second_overlay_cmap>
- -i <second_overlay_alpha_value> 
- -k <second_overlay_label_or_volume>
- -b <underlay_brightness>
- -c <underlay_contrast>
- -x <x_limit>
- -y <y_limit>
- -z <z_limit>
+*  -o <overlay_filepath>
+*  -p <overlay_cmap>
+*  -a <overlay_alpha_value>
+*  -j <overlay_label_or_volume>
+*  -s <second_overlay_filepath>
+*  -h <second_overlay_cmap>
+*  -i <second_overlay_alpha_value> 
+*  -k <second_overlay_label_or_volume>
+*  -b <underlay_brightness>
+*  -c <underlay_contrast>
+*  -x <x_limit>
+*  -y <y_limit>
+*  -z <z_limit>
 
 <br>
 <br>
