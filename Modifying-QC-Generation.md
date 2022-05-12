@@ -21,11 +21,11 @@ Lightbox overlays are generated with `tvb-ukbb/tvb_bb_QC/lightbox.sh`
 -o   <overlay_filepath>               full filepath to overlay image  
 -p   <overlay_cmap>                   fsl colourmap for overlay 
 -a   <overlay_alpha_value>            float from 0 to 100 for opacity of overlay
--j   <overlay_label_or_volume>        "label" or "volume" for overlay type
+-j   <overlay_label_or_volume>        overlay type (e.g. "label", "volume", "linevector")
 -s   <second_overlay_filepath>        full filepath to second overlay image
 -h   <second_overlay_cmap>            fsl colourmap for second overlay
 -i   <second_overlay_alpha_value>     float from 0 to 100 for opacity of second overlay
--k   <second_overlay_label_or_volume> "label" or "volume" for second overlay type
+-k   <second_overlay_label_or_volume> second overlay type (e.g. "label", "volume", "linevector")
 -b   <underlay_brightness>            float from 0 to 100 for underlay brightness
 -c   <underlay_contrast>              float from 0 to 100 for underlay contrast
 -x   <x_limit>                        int % of image to remove bilaterally in the x-axis (10 removes 10% from each side)
