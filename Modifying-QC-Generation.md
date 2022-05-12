@@ -39,7 +39,7 @@ Lightbox overlays features two images, one or more on top (overlays) and one on 
 
 Orthographic appended images provide the same type of overlay as Lightbox images, but with the the option to generate zoomed-in image overlays. This is particularly useful for analyzing the subcortex. 
 
-![Subcort Image with Ortho Appended](https://github.com/McIntosh-Lab/tvb-ukbb/blob/amsterdam/sample_subjects/amsterdam/sub-0001/sub-0001_QC/QC_TVBSchaeferTian420/images/T1_segmentation_labelled_subcort_GM/sub-0001_T1_segmentation_labelled_subcort_GM_coronal_appended.png?raw=true)
+![Subcort Image with Ortho Appended](https://github.com/McIntosh-Lab/tvb-ukbb/blob/amsterdam/sample_subjects/amsterdam/sub-0001/sub-0001_QC/QC_TVBSchaeferTian420/images/T1_segmentation_labelled_subcort_GM/sub-0001_T1_segmentation_labelled_subcort_GM_sagittal_appended.png?raw=true)
 <br>
 <br>
 
