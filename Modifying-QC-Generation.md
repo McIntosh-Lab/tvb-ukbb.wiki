@@ -13,4 +13,4 @@ Lightbox images
 <br>
 Edge images are similar to Lightbox images, but with the overlaid image rendered as red lines. Edge images allow viewers to compare the alignment of prominent features. This is particularly useful for assessing registration quality. 
 
-![Registration Image with Edges](../../blob/amsterdam/sample_subjects/amsterdam/sub-0001/sub-0001_QC/QC_TVBSchaeferTian420/images/T1_registration/order1_sub-0001_T1_registration_axial_appended.png)
+![Registration Image with Edges](../blob/amsterdam/sample_subjects/amsterdam/sub-0001/sub-0001_QC/QC_TVBSchaeferTian420/images/T1_registration/order1_sub-0001_T1_registration_axial_appended.png)
