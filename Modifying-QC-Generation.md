@@ -28,9 +28,9 @@ Lightbox overlays are generated with `tvb-ukbb/tvb_bb_QC/lightbox.sh`.
 -k   <second_overlay_type>            second overlay type (e.g. "label", "volume", "linevector")
 -b   <underlay_brightness>            float from 0 to 100 for underlay brightness
 -c   <underlay_contrast>              float from 0 to 100 for underlay contrast
--x   <x_limit>                        int % of image to remove bilaterally in the x-axis (10 removes 10% from each side)
--y   <y_limit>                        int % of image to remove bilaterally in the y-axis (10 removes 10% from each side)
--z   <z_limit>                        int % of image to remove bilaterally in the y-axis (10 removes 10% from each side)
+-x   <x_limit>                        int % of image to remove bilaterally in the x-axis (e.g. 10 removes 10% from each side)
+-y   <y_limit>                        int % of image to remove bilaterally in the y-axis (e.g. 10 removes 10% from each side)
+-z   <z_limit>                        int % of image to remove bilaterally in the y-axis (e.g. 10 removes 10% from each side)
 ```
 
 <br>
@@ -57,9 +57,9 @@ Orthographic appended images are generated with `tvb-ukbb/tvb_bb_QC/ortho_append
 -t   <underlay_type>                  underlay type (e.g. "label", "volume", "linevector")
 -b   <underlay_brightness>            float from 0 to 100 for underlay brightness
 -c   <underlay_contrast>              float from 0 to 100 for underlay contrast
--x   <x_limit>                        int % of image to remove bilaterally in the x-axis (10 removes 10% from each side)
--y   <y_limit>                        int % of image to remove bilaterally in the y-axis (10 removes 10% from each side)
--z   <z_limit>                        int % of image to remove bilaterally in the y-axis (10 removes 10% from each side)
+-x   <x_limit>                        int % of image to remove bilaterally in the x-axis (e.g. 10 removes 10% from each side)
+-y   <y_limit>                        int % of image to remove bilaterally in the y-axis (e.g. 10 removes 10% from each side)
+-z   <z_limit>                        int % of image to remove bilaterally in the y-axis (e.g. 10 removes 10% from each side)
 -X   <x_zoom>                         float for x-axis zoom
 -Y   <y_zoom>                         float for y-axis zoom
 -Z   <z_zoom>                         float for z-axis zoom
@@ -83,5 +83,5 @@ Edge images are generated with `tvb-ukbb/tvb_bb_QC/edges.sh`.
 
 ```
 -s   <standard_path>           full file-path to folder containing standard images (e.g. ${FSLDIR}/data/standard). only use if one of the images to be overlaid is a standard image. if this option argument is used, then the first non-option argument must be the filename of a standard with a leading forward-slash (e.g. /MNI152_T1_1mm.nii.gz) 
--l   <limit>                   int % of image to remove bilaterally in all axes (10 removes 10% from each side, for each axis)
+-l   <limit>                   int % of image to remove bilaterally in all axes (e.g. 10 removes 10% from each side, for each axis)
 ```
