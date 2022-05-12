@@ -6,7 +6,7 @@ We do not currently provide a tool for users to add new analyses or overlay imag
 
 
 ## Overlays
-There are two types of overlay images featured in the QC Report: 1) lightbox 2) edges. These overlay images are generated in `tvb-ukbb/tvb_bb_QC/tvb_bb_QC.sh` and may be customized with optional arguments described below.
+There are two types of overlay images featured in the QC Report: 1) lightbox 2) edges 3) orthographic appended. These overlay images are generated in `tvb-ukbb/tvb_bb_QC/tvb_bb_QC.sh` and may be customized with optional arguments described below.
 
 <br>
 
@@ -35,8 +35,16 @@ Lightbox overlays features two images, one or more on top (overlays) and one on 
 <br>
 <br>
 
+### Orthographic appended images 
+
+Orthographic appended images provide the same type of overlay as Lightbox images, but with the the option to generate zoomed-in image overlays. This is particularly useful for analyzing the subcortex. 
+
+![Subcort Image with Ortho Appended](https://github.com/McIntosh-Lab/tvb-ukbb/blob/amsterdam/sample_subjects/amsterdam/sub-0001/sub-0001_QC/QC_TVBSchaeferTian420/images/T1_segmentation_labelled_subcort_GM/sub-0001_T1_segmentation_labelled_subcort_GM_coronal_appended.png?raw=true)
+<br>
+<br>
+
 ### Edge images 
 
-Edge images are similar to Lightbox images, but with the overlaid image rendered as red lines. Edge images allow viewers to compare the alignment of prominent features. This is particularly useful for assessing registration quality. 
+Edge images are also similar to Lightbox images, but with the overlaid image rendered as red lines. Edge images allow viewers to compare the alignment of prominent features. This is particularly useful for assessing registration quality. 
 
 ![Registration Image with Edges](https://github.com/McIntosh-Lab/tvb-ukbb/blob/amsterdam/sample_subjects/amsterdam/sub-0001/sub-0001_QC/QC_TVBSchaeferTian420/images/T1_registration/order1_sub-0001_T1_registration_axial_appended.png?raw=true)
