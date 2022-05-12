@@ -20,17 +20,17 @@ Lightbox overlays features two images, one or more on top (overlays) and one on 
 -o <overlay_filepath>
 <br>
 -p <overlay_cmap>
-*  -a <overlay_alpha_value>
-*  -j <overlay_label_or_volume>
-*  -s <second_overlay_filepath>
-*  -h <second_overlay_cmap>
-*  -i <second_overlay_alpha_value> 
-*  -k <second_overlay_label_or_volume>
-*  -b <underlay_brightness>
-*  -c <underlay_contrast>
-*  -x <x_limit>
-*  -y <y_limit>
-*  -z <z_limit>
+<br>  -a <overlay_alpha_value>
+<br>  -j <overlay_label_or_volume>
+<br>  -s <second_overlay_filepath>
+<br>  -h <second_overlay_cmap>
+<br>  -i <second_overlay_alpha_value> 
+<br>  -k <second_overlay_label_or_volume>
+<br>  -b <underlay_brightness>
+<br>  -c <underlay_contrast>
+<br>  -x <x_limit>
+<br>  -y <y_limit>
+<br>  -z <z_limit>
 
 <br>
 <br>
