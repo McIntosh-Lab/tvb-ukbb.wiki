@@ -12,4 +12,4 @@ There are two types of overlay images featured in the QC Report: 1) lightbox 2) 
 Lightbox images 
 <br>
 Edge images are similar to Lightbox images, but with the overlaid image rendered as red lines. Edge images allow viewers to compare the alignment of prominent features. This is particularly useful for assessing registration quality. 
-![Registration Image with Edges](https://github.com/McIntosh-Lab/tvb-ukbb/blob/amsterdam/sample_subjects/amsterdam/sub-0001/sub-0001_QC/QC_TVBSchaeferTian420/images/T1_registration/order1_sub-0001_T1_registration_axial_appended.png?raw=true)
+![Registration Image with Edges](https://raw.githubusercontent.com/McIntosh-Lab/tvb-ukbb/amsterdam/sample_subjects/amsterdam/sub-0001/sub-0001_QC/QC_TVBSchaeferTian420/images/T1_registration/order1_sub-0001_T1_registration_axial_appended.png)
