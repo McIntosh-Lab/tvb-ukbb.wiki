@@ -12,7 +12,7 @@ Reparcellation tool details can be found [here](https://github.com/McIntosh-Lab/
 <br>
 <br>
 
-## QC tar
+## QC Report tar Tool
 
 The QC Report can be extracted from a processed subject and compressed into an archive named _sub-XXXXX_QC.tar_. The QC report included in the tar is standalone and portable. No software is required to view the report, only a browser. The tar sits at ~100MB for each subject. This allows users to view QC Reports on any computer and eliminates the need for X forwarding over SSH to perform quality control.  
 
@@ -30,6 +30,6 @@ _subject_list.tsv_ is a file with a list of subject IDs, one per line. This will
 <br>
 <br>
 
-## BIDS Tool
+## BIDS Conversion Tool
 
 The TVB-UKBB pipeline outputs can be reorganized and renamed to follow the Brain Imaging Data Structure (BIDS) standard. The tool can be found [here](). If you edit the pipeline such that it generates new derivative data in a non-BIDS format, you will need to edit the [dictionary]() to include the newly generated files and their desired BIDS-compliant filenames and locations. Usage instructions for running the BIDS tool [here]().
