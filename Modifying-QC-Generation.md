@@ -11,11 +11,11 @@ There are two types of overlay images featured in the QC Report: 1) lightbox 2) 
 
 ### Lightbox images 
 
-Lightbox overlays features two images, one or more on top (overlays) and one on the bottom (underlay). 
+Lightbox overlays features two images, one or more on top (overlays) and one on the bottom (underlay). This generates three images, one from each orientation. 
 
 ![Overlay Image with Lightbox](https://github.com/McIntosh-Lab/tvb-ukbb/blob/amsterdam/sample_subjects/amsterdam/sub-0001/sub-0001_QC/QC_TVBSchaeferTian420/images/T1_extraction_masked/sub-0001_T1_extraction_masked_coronal.png?raw=true)
 
-Lightbox overlays are generated with `tvb-ukbb/tvb_bb_QC/lightbox.sh`. This generates three images, one from each orientation.
+Lightbox overlays are generated with `tvb-ukbb/tvb_bb_QC/lightbox.sh`.
 
 ```
 -o   <overlay_filepath>               full filepath to overlay image  
@@ -38,11 +38,11 @@ Lightbox overlays are generated with `tvb-ukbb/tvb_bb_QC/lightbox.sh`. This gene
 
 ### Orthographic appended images 
 
-Orthographic appended images provide the same type of overlay as Lightbox images, but with the the option to generate zoomed-in image overlays. This is particularly useful for analyzing the subcortex. 
+Orthographic appended images provide the same type of overlay as Lightbox images, but with the the option to generate zoomed-in image overlays. This is particularly useful for analyzing the subcortex. This generates three images, one from each orientation.
 
 ![Subcort Image with Ortho Appended](https://github.com/McIntosh-Lab/tvb-ukbb/blob/amsterdam/sample_subjects/amsterdam/sub-0001/sub-0001_QC/QC_TVBSchaeferTian420/images/T1_segmentation_labelled_subcort_GM/sub-0001_T1_segmentation_labelled_subcort_GM_sagittal_appended.png?raw=true)
 
-Orthographic appended images are generated with `tvb-ukbb/tvb_bb_QC/ortho_appended.sh`. This generates three images, one from each orientation.
+Orthographic appended images are generated with `tvb-ukbb/tvb_bb_QC/ortho_appended.sh`.
 
 
 ```
@@ -74,25 +74,14 @@ Orthographic appended images are generated with `tvb-ukbb/tvb_bb_QC/ortho_append
 
 ### Edge images 
 
-Edge images are also similar to Lightbox images, but with the overlaid image rendered as red lines. Edge images allow viewers to compare the alignment of prominent features. This is particularly useful for assessing registration quality. 
+Edge images are also similar to Lightbox images, but with the overlaid image rendered as red lines. Edge images allow viewers to compare the alignment of prominent features. This is particularly useful for assessing registration quality. This generates six images, two from each orientation (underlay and overlay are switched between these two). 
 
 ![Registration Image with Edges](https://github.com/McIntosh-Lab/tvb-ukbb/blob/amsterdam/sample_subjects/amsterdam/sub-0001/sub-0001_QC/QC_TVBSchaeferTian420/images/T1_registration/order1_sub-0001_T1_registration_axial_appended.png?raw=true)
 
-Edge images are generated with `tvb-ukbb/tvb_bb_QC/edges.sh`. This generates six images, two from each orientation (underlay and overlay are switched between these two).
+Edge images are generated with `tvb-ukbb/tvb_bb_QC/edges.sh`.
 
 
 ```
--o   <overlay_filepath>               full filepath to overlay image  
--p   <overlay_cmap>                   fsl colourmap for overlay 
--a   <overlay_alpha_value>            float from 0 to 100 for opacity of overlay
--j   <overlay_label_or_volume>        "label" or "volume" for overlay type
--s   <second_overlay_filepath>        full filepath to second overlay image
--h   <second_overlay_cmap>            fsl colourmap for second overlay
--i   <second_overlay_alpha_value>     float from 0 to 100 for opacity of second overlay
--k   <second_overlay_label_or_volume> "label" or "volume" for second overlay type
--b   <underlay_brightness>            float from 0 to 100 for underlay brightness
--c   <underlay_contrast>              float from 0 to 100 for underlay contrast
--x   <x_limit>                        int % of image to remove bilaterally in the x-axis (10 removes 10% from each side)
--y   <y_limit>                        int % of image to remove bilaterally in the y-axis (10 removes 10% from each side)
--z   <z_limit>                        int % of image to remove bilaterally in the y-axis (10 removes 10% from each side)
+-s   <standard_path>           full file-path to folder containing standard images (e.g. ${FSLDIR}/data/standard). only use if one of the images to be overlaid is a standard image. if this option argument is used, then the first non-option argument must be the filename of a standard with a leading forward-slash (e.g. /MNI152_T1_1mm.nii.gz) 
+-l   <limit>                   int % of image to remove bilaterally in all axes (10 removes 10% from each side, for each axis)
 ```
