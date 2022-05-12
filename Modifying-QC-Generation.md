@@ -10,7 +10,7 @@ There are two types of overlay images featured in the QC Report: 1) lightbox 2) 
 
 <br>
 
-####Lightbox images 
+#### Lightbox images 
 
 Lightbox overlays features two images, one on top (overlay) and one on the bottom (underlay).
 
@@ -19,7 +19,7 @@ Lightbox overlays features two images, one on top (overlay) and one on the botto
 
 <br>
 
-####Edge images 
+#### Edge images 
 
 Edge images are similar to Lightbox images, but with the overlaid image rendered as red lines. Edge images allow viewers to compare the alignment of prominent features. This is particularly useful for assessing registration quality. 
 
