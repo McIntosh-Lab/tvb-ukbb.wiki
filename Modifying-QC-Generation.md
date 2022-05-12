@@ -5,7 +5,7 @@ We do not currently provide a tool for users to add new analyses or overlay imag
 
 
 ## Overlays
-There are two types of overlay images featured in the QC Report: 1) lightbox 2) edges 3) orthographic appended. These overlay images are generated in `tvb-ukbb/tvb_bb_QC/tvb_bb_QC.sh` and may be customized with optional arguments described below.
+There are three types of overlay images featured in the QC Report: 1) lightbox 2) orthographic appended 3) edges. These overlay images are generated in `tvb-ukbb/tvb_bb_QC/tvb_bb_QC.sh` and may be customized with optional arguments described below.
 
 <br>
 
