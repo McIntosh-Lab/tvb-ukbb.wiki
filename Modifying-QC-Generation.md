@@ -49,16 +49,24 @@ Orthographic appended images are generated with `tvb-ukbb/tvb_bb_QC/ortho_append
 -o   <overlay_filepath>               full filepath to overlay image  
 -p   <overlay_cmap>                   fsl colourmap for overlay 
 -a   <overlay_alpha_value>            float from 0 to 100 for opacity of overlay
--j   <overlay_label_or_volume>        "label" or "volume" for overlay type
+-j   <overlay_type>                   overlay type (e.g. "label", "volume", "linevector")
 -s   <second_overlay_filepath>        full filepath to second overlay image
 -h   <second_overlay_cmap>            fsl colourmap for second overlay
 -i   <second_overlay_alpha_value>     float from 0 to 100 for opacity of second overlay
--k   <second_overlay_label_or_volume> "label" or "volume" for second overlay type
+-k   <second_overlay_type>            second overlay type (e.g. "label", "volume", "linevector")
+-t   <underlay_type>                  underlay type (e.g. "label", "volume", "linevector")
 -b   <underlay_brightness>            float from 0 to 100 for underlay brightness
 -c   <underlay_contrast>              float from 0 to 100 for underlay contrast
 -x   <x_limit>                        int % of image to remove bilaterally in the x-axis (10 removes 10% from each side)
 -y   <y_limit>                        int % of image to remove bilaterally in the y-axis (10 removes 10% from each side)
 -z   <z_limit>                        int % of image to remove bilaterally in the y-axis (10 removes 10% from each side)
+-X   <x_zoom>                         float for x-axis zoom
+-Y   <y_zoom>                         float for y-axis zoom
+-Z   <z_zoom>                         float for z-axis zoom
+-u   <x_centre> 						  float coordinates for centre of x-axis image (e.g. "0.05045 -0.11195")
+-v   <y_centre> 						  float coordinates for centre of x-axis image (e.g. "0.05045 -0.11195")
+-w   <z_centre> 						  float coordinates for centre of x-axis image (e.g. "0.05045 -0.11195")
+-O   <orientation> 						  int (0,1,2) to generate only one image from one orientation instead of default three images of three orientations (0 - saggital, 1 - coronal, 2 - axial)
 ```
 
 <br>
