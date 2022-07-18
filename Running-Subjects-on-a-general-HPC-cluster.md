@@ -15,7 +15,7 @@ Once the Singularity Image has been loaded, there are three options for submitti
 
 ### 1) Running `submit_subject.sh` on a system with SLURM installed
 
-`cd` to the directory containing your subjects before running your subject with the `sbatch` command. <subject> should be the name of the subdirectory for your subject (e.g. sub-0001)
+`cd` to the directory containing your subjects before running your subject with the `sbatch` command. \<subject\> should be the name of the subdirectory for your subject (e.g. sub-0001)
 
 ```	
 cd <path/to/dir/containing/subjects>
