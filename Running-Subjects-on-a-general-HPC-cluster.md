@@ -15,14 +15,14 @@ Once the Singularity Image has been loaded, there are three options for submitti
 
 ### 1) Running `submit_subject.sh` on a system with SLURM installed
 
-See below for sample `submit_subject.sh` script.
+`cd` to the directory containing your subjects before running your subject with the `sbatch` command. <subject> should be the name of the subdirectory for your subject (e.g. sub-0001)
 
 ```	
 cd <path/to/dir/containing/subjects>
 sbatch -J <subject> <path/to/submit_subject.sh> <subjDir>
 ```
 
-Here is an example `submit_subject.sh` script (modify file paths accordingly):
+The `sbatch` command makes use of a `submit_subject.sh` script. Here is an example `submit_subject.sh` script (modify file paths accordingly):
 ```
 #!/bin/bash
 #SBATCH --account=<account_name>
@@ -97,4 +97,4 @@ while IFS= read -r subjname; do
 done < "$1"
 ```
 
-would allow you to iterate over a .txt file containing one subject name per line and submit each subject. Be sure that the Singularity container and pipeline command parameters are set correctly.
+would allow you to iterate over a .txt file containing one subject name per line and submit each subject. Be sure that the Singularity container and pipeline command parameters are set correctly. Remember to `cd` to the directory containing all your subject folders before running the batch script.
