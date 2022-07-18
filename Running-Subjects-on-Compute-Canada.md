@@ -19,7 +19,7 @@ Once the Singularity Image has been loaded, there are three options for submitti
 
 ### 1) Running `submit_subject.sh`
 
-See below for sample `submit_subject.sh` script.
+`cd` to the directory containing your subjects before running your subject with the `sbatch` command. \<subject\> should be the name of the subdirectory for your subject (e.g. sub-0001)
 
 ```	
 cd <path/to/dir/containing/subjects>
@@ -50,7 +50,7 @@ Note: the TVB-UKBB pipeline requires a P100-type GPU to properly run the CUDA-en
 <br>
 
 ### 2) Running `singularity run`
-This method allows you to directly execute the container on a subject without using SLURM. This will run on the machine you're logged into so be careful if you're just on a login node.
+This method allows you to directly execute the container on a subject without using SLURM. This will run on the machine you're logged into so be careful if you're just on a login node. Ensure you are in the directory containing all subject folders. \<subjDir\> should be the name of the subdirectory for your subject (e.g. sub-0001)
 
 ```
 singularity run --nv -B /scratch -B /cvmfs -B /project <path/to/singularity/image/file> <subjDir> <path/to/tvb-ukbb/>
