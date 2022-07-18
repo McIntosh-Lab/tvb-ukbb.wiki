@@ -31,6 +31,12 @@ Modify `init_vars` in the repository's root directory so that the appropriate en
 
     ANTSPATH
 
+
+If your machine does not have a GPU, change the following to false:
+
+    PROBTRACKX_GPU
+
+
 Other variables you might want change include:
 
     SUBJECT_AGE_LIST
