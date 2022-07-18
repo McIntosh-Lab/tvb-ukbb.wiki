@@ -38,6 +38,8 @@ singularity run --nv -B /scratch -B /cvmfs -B /project <path/to/singularity/imag
 ```
 Note: the TVB-UKBB pipeline requires a P100-type GPU to properly run the CUDA-enabled versions of BEDPOSTX, PROBTRACKX, and EDDY. These are upstream requirements due to the way these FSL libraries are implemented. Please check your HPC system's available nodes and their specifications to see if these are available. If they aren't, consider using the batched CPU version instead. 
 
+NOTE: You may need to add additional `-B <file_path>` arguments to include the top-most directory of your /<path/to/singularity/image/file/>. For example, if your /<path/to/singularity/image/file/> is /home/adife/tvb-ukbb_new.sif then you should add a `-B /home` argument to the `singularity run` command.
+
 <br>
 
 <br>
@@ -49,6 +51,8 @@ This method allows you to directly execute the container on a subject without us
 ```
 singularity run --nv -B /scratch -B /cvmfs -B /project <path/to/singularity/image/file> <subjDir> <path/to/tvb-ukbb/>
 ```
+
+NOTE: You may need to add additional `-B <file_path>` arguments to include the top-most directory of your /<path/to/singularity/image/file/>. For example, if your /<path/to/singularity/image/file/> is /home/adife/tvb-ukbb_new.sif then you should add a `-B /home` argument to the `singularity run` command.
 
 <br>
 
