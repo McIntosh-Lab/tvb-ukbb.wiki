@@ -36,7 +36,7 @@ Perform manual classification and generate a text file with your labels. See [FI
 
 ```${FSL_FIXDIR}/fix . ${FSL_FIXDIR}/training_files/${TRAINING_FILE} 20 -m -h 100``` 
 
-to be 
+to
 
 ```${FSL_FIXDIR}/fix -a <path>/<to>/<your_manual_labelled_IC_file>.txt -m -h 100```
 
