@@ -25,5 +25,13 @@ In order to do so, first run your subject through MELODIC, commenting out all st
 3. Run your subject(s). The pipeline will stop after FEAT (MELODIC).
 
 
+Perform manual classification and generate a text file with your labels. See [FIX User Guide](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FIX/UserGuide) for details. You will then need to edit 
 
-https://github.com/McIntosh-Lab/tvb-ukbb/discussions/166
+```${FSL_FIXDIR}/fix . ${FSL_FIXDIR}/training_files/${TRAINING_FILE} 20 -m -h 100``` 
+
+in [Line 28 of bb_functional_pipeline/bb_fix](https://github.com/McIntosh-Lab/tvb-ukbb/blob/e917c1100e83cab239809f902116f9c19434366e/bb_functional_pipeline/bb_fix#L28) to be 
+
+```${FSL_FIXDIR}/fix -a <path>/<to>/<your_manual_labelled_IC_file>.txt -m -h 100```
+
+
+You will then need to 
