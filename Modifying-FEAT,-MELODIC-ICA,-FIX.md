@@ -20,8 +20,8 @@ Replace \<num_ICs\> with your desired number of ICs.
 You may choose to perform manual classification of ICs, providing a hand-labelled text file to FIX instead of a training file.
 
 In order to do so, first run your subject through MELODIC, commenting out all steps of the pipeline past that point:
-1. Comment out subpipes: [diffusion](https://github.com/McIntosh-Lab/tvb-ukbb/blob/98a7d7a4ff8d26fd828f6f3e7070150f5cb13e01/bb_pipeline_tools/bb_pipeline.py#L140), [IDP generation](https://github.com/McIntosh-Lab/tvb-ukbb/blob/98a7d7a4ff8d26fd828f6f3e7070150f5cb13e01/bb_pipeline_tools/bb_pipeline.py#L142), and [QC](https://github.com/McIntosh-Lab/tvb-ukbb/blob/98a7d7a4ff8d26fd828f6f3e7070150f5cb13e01/bb_pipeline_tools/bb_pipeline.py#L146)
-2. Comment out jobs: [FIX](https://github.com/McIntosh-Lab/tvb-ukbb/blob/be604f4c6427d1e80bf94c4f6a4e799edc5d7090/bb_functional_pipeline/bb_pipeline_func.py#L96), [FC generation](https://github.com/McIntosh-Lab/tvb-ukbb/blob/be604f4c6427d1e80bf94c4f6a4e799edc5d7090/bb_functional_pipeline/bb_pipeline_func.py#L106), and [rfMRI cleanup](https://github.com/McIntosh-Lab/tvb-ukbb/blob/be604f4c6427d1e80bf94c4f6a4e799edc5d7090/bb_functional_pipeline/bb_pipeline_func.py#L129)
+1. Comment out subpipes from bb_pipeline_tools/bb_pipeline.py: [diffusion](https://github.com/McIntosh-Lab/tvb-ukbb/blob/98a7d7a4ff8d26fd828f6f3e7070150f5cb13e01/bb_pipeline_tools/bb_pipeline.py#L140), [IDP generation](https://github.com/McIntosh-Lab/tvb-ukbb/blob/98a7d7a4ff8d26fd828f6f3e7070150f5cb13e01/bb_pipeline_tools/bb_pipeline.py#L142), and [QC](https://github.com/McIntosh-Lab/tvb-ukbb/blob/98a7d7a4ff8d26fd828f6f3e7070150f5cb13e01/bb_pipeline_tools/bb_pipeline.py#L146)
+2. Comment out jobs from bb_functional_pipeline/bb_pipeline_func.py: [FIX](https://github.com/McIntosh-Lab/tvb-ukbb/blob/be604f4c6427d1e80bf94c4f6a4e799edc5d7090/bb_functional_pipeline/bb_pipeline_func.py#L96), [FC generation](https://github.com/McIntosh-Lab/tvb-ukbb/blob/be604f4c6427d1e80bf94c4f6a4e799edc5d7090/bb_functional_pipeline/bb_pipeline_func.py#L106), [rfMRI cleanup](https://github.com/McIntosh-Lab/tvb-ukbb/blob/be604f4c6427d1e80bf94c4f6a4e799edc5d7090/bb_functional_pipeline/bb_pipeline_func.py#L129), and any tfMRI processing
 3. Run your subject(s). The pipeline will stop after FEAT (MELODIC).
 
 
@@ -34,4 +34,7 @@ in [Line 28 of bb_functional_pipeline/bb_fix](https://github.com/McIntosh-Lab/tv
 ```${FSL_FIXDIR}/fix -a <path>/<to>/<your_manual_labelled_IC_file>.txt -m -h 100```
 
 
-You will then need to 
+In order to resume the pipeline, restore the code commented out in steps 1 and 2. 
+4. Comment out jobs from bb_functional_pipeline/bb_pipeline_func.py: [structural postprocessing](https://github.com/McIntosh-Lab/tvb-ukbb/blob/98a7d7a4ff8d26fd828f6f3e7070150f5cb13e01/bb_functional_pipeline/bb_pipeline_func.py#L76), [gradecho fieldmap processing](https://github.com/McIntosh-Lab/tvb-ukbb/blob/98a7d7a4ff8d26fd828f6f3e7070150f5cb13e01/bb_functional_pipeline/bb_pipeline_func.py#L86), [rfMRI prep](https://github.com/McIntosh-Lab/tvb-ukbb/blob/98a7d7a4ff8d26fd828f6f3e7070150f5cb13e01/bb_functional_pipeline/bb_pipeline_func.py#L105), and [FEAT](https://github.com/McIntosh-Lab/tvb-ukbb/blob/98a7d7a4ff8d26fd828f6f3e7070150f5cb13e01/bb_functional_pipeline/bb_pipeline_func.py#L120). 
+5. Comment out subpipes from bb_pipeline_tools/bb_pipeline.py: [file manager](https://github.com/McIntosh-Lab/tvb-ukbb/blob/98a7d7a4ff8d26fd828f6f3e7070150f5cb13e01/bb_pipeline_tools/bb_pipeline.py#L83), [basic QC](https://github.com/McIntosh-Lab/tvb-ukbb/blob/98a7d7a4ff8d26fd828f6f3e7070150f5cb13e01/bb_pipeline_tools/bb_pipeline.py#L87), and [structural](https://github.com/McIntosh-Lab/tvb-ukbb/blob/98a7d7a4ff8d26fd828f6f3e7070150f5cb13e01/bb_pipeline_tools/bb_pipeline.py#L113)
+6. Run your subject(s).
