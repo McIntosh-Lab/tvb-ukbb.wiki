@@ -32,7 +32,7 @@ In order to do so, first run your subject through MELODIC, commenting out all st
 <br>
 
 
-Perform manual classification and generate a text file with your labels. See [FIX User Guide](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FIX/UserGuide) for details. You will then need to edit the following in [bb_functional_pipeline/bb_fix](https://github.com/McIntosh-Lab/tvb-ukbb/blob/e917c1100e83cab239809f902116f9c19434366e/bb_functional_pipeline/bb_fix#L28):
+Perform manual classification and generate a text file with your labels in your ICA directory. See [FIX User Guide](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FIX/UserGuide) for details. You will then need to edit the following in [bb_functional_pipeline/bb_fix](https://github.com/McIntosh-Lab/tvb-ukbb/blob/e917c1100e83cab239809f902116f9c19434366e/bb_functional_pipeline/bb_fix#L28):
 
 ```${FSL_FIXDIR}/fix . ${FSL_FIXDIR}/training_files/${TRAINING_FILE} 20 -m -h 100``` 
 
