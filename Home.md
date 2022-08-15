@@ -28,6 +28,7 @@ To search for content in our codebase, wiki, or discussions, enter the following
     * [Modifying init_vars](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Modifying-init_vars)
     * [Supported Features](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Supported-Features)
     * [Modifying `bb_file_manager.py` to capture input files](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Modifying-bb_file_manager.py-to-capture-input-files)
+    * [Modifying FEAT, ICA, FIX](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Modifying-FEAT,-MELODIC-ICA,-FIX)
     * [Modifying IDP Generation](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Modifying-IDP-Generation)
     * [Modifying QC Generation](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Modifying-QC-Generation)
   * [Inputs](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Inputs)
