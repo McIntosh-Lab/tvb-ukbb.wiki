@@ -42,6 +42,8 @@ to
 
 <br>
 
+For generalizability and code-automation it is recommended that you have your manual labelled IC file placed in the corresponding ICA directory and `<path>/<to>/<your_manual_labelled_IC_file>.txt` can just be the filename of the manual labelled IC file.
+ 
 In order to resume the pipeline and finish processing your subjects:
 1. restore the code commented out in steps 1 and 2 above. 
 2. Comment out jobs from bb_functional_pipeline/bb_pipeline_func.py: [structural postprocessing](https://github.com/McIntosh-Lab/tvb-ukbb/blob/98a7d7a4ff8d26fd828f6f3e7070150f5cb13e01/bb_functional_pipeline/bb_pipeline_func.py#L76), [gradecho fieldmap processing](https://github.com/McIntosh-Lab/tvb-ukbb/blob/98a7d7a4ff8d26fd828f6f3e7070150f5cb13e01/bb_functional_pipeline/bb_pipeline_func.py#L86), [rfMRI prep](https://github.com/McIntosh-Lab/tvb-ukbb/blob/98a7d7a4ff8d26fd828f6f3e7070150f5cb13e01/bb_functional_pipeline/bb_pipeline_func.py#L105), and [FEAT](https://github.com/McIntosh-Lab/tvb-ukbb/blob/98a7d7a4ff8d26fd828f6f3e7070150f5cb13e01/bb_functional_pipeline/bb_pipeline_func.py#L120). 
