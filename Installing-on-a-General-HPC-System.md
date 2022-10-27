@@ -21,6 +21,8 @@ Note: the container doesn't have the repository installed into it since the cont
 
     git clone https://github.com/McIntosh-Lab/tvb-ukbb.git
 
+We release bugfixes and introduce new features on a rolling basis. If you have been working on a local version or a fork of the pipeline, please be sure to pull the most recent version of the pipeline before you run your data.
+
 ### Modify `init_vars`
 
 Modify `init_vars` in the repository's root directory so that the appropriate environment variables point to the correct locations of your remaining installed dependencies. Here are the variables you'll most likely need to change:
