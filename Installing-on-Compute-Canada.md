@@ -32,6 +32,8 @@ Note: the container doesn't have the repository installed into it since the cont
 
     git clone https://github.com/McIntosh-Lab/tvb-ukbb.git
 
+We release bugfixes and introduce new features on a rolling basis. If you have been working on a local version or a fork of the pipeline, please be sure to pull the most recent version of the pipeline before you run your data.
+
 ### Modify `init_vars`
 
 The environment variables in `init_vars` are set to the Compute Canada locations for `AFNI`, `FreeSurfer`, and `ANTS`.
