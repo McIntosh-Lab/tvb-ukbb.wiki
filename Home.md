@@ -4,7 +4,7 @@ Welcome to the `tvb-ukbb` wiki! This is the knowledge base for the TVB-UKBB Pipe
 This code supports the submitted paper "**A robust modular automated neuroimaging pipeline for model inputs to TheVirtualBrain**" by Noah Frazier-Logue, Justin Wang, Zheng Wang, Devin Sodums, Anisha Khosla, Alexandria Samson, Anthony R. McIntosh, and Kelly Shen.
 
 ## Paper
-The paper has a full overview of the methods for the overall pipeline and each sub-pipeline (i.e. structural, functional, diffusion, QC). See here for the paper preprint: [A robust modular automated neuroimaging pipeline for model inputs to TheVirtualBrain](https://doi.org/10.1101/2022.02.24.481836)
+The paper has a full overview of the methods for the overall pipeline and each sub-pipeline (i.e. structural, functional, diffusion, QC). See here for the paper: [A robust modular automated neuroimaging pipeline for model inputs to TheVirtualBrain](https://doi.org/10.3389/fninf.2022.883223)
 
 ## Searching the Wiki
 To search for content in our codebase, wiki, or discussions, enter the following in the GitHub search bar:
@@ -18,11 +18,11 @@ To search for content in our codebase, wiki, or discussions, enter the following
 * [User Guide](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/User-Guide)
   * [Installation](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Installation)
     * [Installation on a General HPC/non-HPC System](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Installing-on-a-General-HPC-System)
-    * [Installing on Compute Canada](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Installing-on-Compute-Canada)
+    * [Installing on Digital Research Alliance of Canada's infrastructure](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Installing-on-Compute-Canada)
     * [Installing on SGE (legacy)](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Installing-on-SGE)
   * [Basic Usage](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Basic-Usage)
     * [Running Subjects on a General HPC/non-HPC system](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Running-Subjects-on-a-general-HPC-cluster)
-    * [Running Subjects on Compute Canada](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Running-Subjects-on-Compute-Canada)
+    * [Running Subjects on Digital Research Alliance of Canada's infrastructure](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Running-Subjects-on-Compute-Canada)
     * [Running Subjects on SGE (legacy)](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Running-Subjects-on-SGE)
   * [Customizing the pipeline to your dataset](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Customizing-the-Pipeline)
     * [Modifying init_vars](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Modifying-init_vars)
