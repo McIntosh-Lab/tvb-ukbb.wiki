@@ -6,8 +6,8 @@ This page contains instructions for running subjects through the TVB-UKBB pipeli
 # General HPC Installation
 [General HPC Installation and Usage](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/General-HPC-Installation-and-Usage)
 
-# Compute Canada
-[Installing on Compute Canada](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Installing-and-Basic-Usage-on-Compute-Canada)
+# Digital Research Alliance of Canada
+[Installing on Digital Research Alliance of Canada's infrastructure](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Installing-on-Digital-Research-Alliance-of-Canada's-infrastructure)
 
 
 # Sun Grid Engine (SGE) - Legacy
