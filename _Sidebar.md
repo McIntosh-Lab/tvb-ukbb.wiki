@@ -9,7 +9,7 @@
     * [Installing on SGE (legacy)](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Installing-on-SGE)
   * [Basic Usage](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Basic-Usage)
     * [Running Subjects on a General HPC/non-HPC system](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Running-Subjects-on-a-general-HPC-cluster)
-    * [Running Subjects on Digital Research Alliance of Canada's infrastructure](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Running-Subjects-on-Compute-Canada)
+    * [Running Subjects on Digital Research Alliance of Canada's infrastructure](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Running-Subjects-on-the-Digital-Research-Alliance-of-Canada's-infrastructrue)
     * [Running Subjects on SGE (legacy)](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Running-Subjects-on-SGE)
   * [Customizing the pipeline to your dataset](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Customizing-the-Pipeline)
     * [Modifying init_vars](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Modifying-init_vars)
