@@ -13,7 +13,7 @@ Currently, gradient distortion correction, NODDI,  AUTOPTX, task fMRI and suscep
 <br>
 
 ## Parcellations
-We provide some parcellations in `/templates/parcellations` but you may use any brain parcellation you wish with the TVB-UKBB pipeline. Your parcellation should be a NIFTI image of gray matter ROIs specified on FSL's MNI152 1mm template and placed in `/templates/parcellations`. A tab-separated look-up table with ROI label numbers and ROI names must also be provided in the same directory. Both the parcellation and look-up table should be referenced appropriately in the `init_vars` file.
+We provide some parcellations in `/templates/parcellations` but you may use any brain parcellation you wish with the TVB-UKBB pipeline. Your parcellation should be a NIFTI image of gray matter ROIs specified on FSL's MNI152 1mm template and placed in `/templates/parcellations`. A tab-separated look-up table with ROI label numbers and ROI names must also be provided in the same directory. Both the parcellation and look-up table should be referenced appropriately in the `init_vars` file. Connectivity matrices are organized in the order that ROIs appear in the look-up table, regardless of the ROI label numbers. In this way, a user may wish to specify an order different from ascending ROI labels.
 
 If you also wish to compute the temporal signal-to-noise ratio of highly susceptible areas separately from the rest of the brain (part of the IDP pipeline), you must also provide a mask of those areas and place it in `/templates/parcellations`. Its filename must also be specified in the `init_vars` file. This mask is typically created using some subset of ROIs from the parcellation image.
 
