@@ -11,6 +11,6 @@ Running a subject with the reparcellation tool is almost the same as running the
 * `PARC_NAME` to your desired parcellation name. Note that parcellation-specific output files will be appended with this parcellation name.
 * `PARC_LUT` to your desired parcellation lookup table.
 * `PARC_IMG` to your desired parcellation image.
-* `PARCELLATE` to `true`
+* `REPARCELLATE` to `true`
 
 
