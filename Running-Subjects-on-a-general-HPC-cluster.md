@@ -12,7 +12,8 @@ Once the Singularity Image has been loaded, there are three options for submitti
 3. [Running `bb_pipeline.py` from inside the Singularity Image](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Running-Subjects-on-Compute-Canada#running-bb_pipelinepy-from-inside-the-singularity-image)
 
 <br>
-
+Please note that if you'd like to re-process an previously processed subject, you will need to clear your subject's folder so that it only contains the `rawdata` subdirectory. The exception for this requirement is when [reparcellating](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Reparcellation-Tool), in which case the subject folder can be left intact.
+<br>
 ### 1) Running `submit_subject.sh` on a system with SLURM installed
 
 `cd` to the directory containing your subjects before running your subject with the `sbatch` command. \<subject\> should be the name of the subdirectory for your subject (e.g. sub-0001)
