@@ -21,6 +21,8 @@ Once the Singularity Image has been loaded, there are three options for submitti
 
 `cd` to the directory containing your subjects before running your subject with the `sbatch` command. \<subject\> should be the name of the subdirectory for your subject (e.g. sub-0001)
 
+Please note that if you'd like to re-process an previously processed subject, you will need to clear your subject's folder so that it only contains the `rawdata` subdirectory. The exception for this requirement is when [reparcellating](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Reparcellation-Tool), in which case the subject folder can be left intact.
+
 ```	
 cd <path/to/dir/containing/subjects>
 sbatch -J <subject> <path/to/submit_subject.sh> <subjDir>
