@@ -4,6 +4,7 @@ This page contains frequently asked questions and common mistakes.
 * [Which parcellation should I use?](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/FAQ#question-2)
 * [Can I use the structural connectivity matrices as-is?](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/FAQ#can-i-use-the-structural-connectivity-matrices-as-is)
 * [I need to reprocess my subject. Is there anything I need to watch out for?](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/FAQ#i-need-to-reprocess-my-subject-is-there-anything-i-need-to-watch-out-for)
+* [I used the reparcellation tool but received incomplete outputs. What went wrong?](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/FAQ#i-used-the-reparcellation-tool-but-received-incomplete-outputs-what-went-wrong)
 * [Looking for more help?](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/FAQ/_edit#looking-for-more-help)
 
 ## Why does FIX (FMRIB's ICA-based Xnoiseifier) perform poorly?
@@ -22,9 +23,6 @@ If you'd like to re-process an previously processed subject (including failed pr
 One possible issue/solution is the following:
 The subject you are processing with the reparcellation tool MUST have been already processed with the regular pipeline and MUST contain parcellation-specific outputs with parcellation-specific filenames (for your original parcellation). If your subject has been processed by an earlier version of the regular TVB-UKBB pipeline and does not contain output files with parcellation-specific filenames, then you can rename their parcellation-specific outputs to contain the parcellation name with [bb_pipeline_tools/parcellation_filename_updater.sh](bb_pipeline_tools/parcellation_filename_updater.sh). Once the filenames are updated for your subject, you can process it with the reparcellation tool. 
 
-## I used the reparcellation tool but received incomplete outputs. What went wrong?
-One possible issue/solution is the following:
-The subject you are processing with the reparcellation tool MUST have been already processed with the regular pipeline and MUST contain parcellation-specific outputs with parcellation-specific filenames (for your original parcellation). If your subject has been processed by an earlier version of the regular TVB-UKBB pipeline and does not contain output files with parcellation-specific filenames, then you can rename their parcellation-specific outputs to contain the parcellation name with [bb_pipeline_tools/parcellation_filename_updater.sh](bb_pipeline_tools/parcellation_filename_updater.sh). Once the filenames are updated for your subject, you can process it with the reparcellation tool. 
 
 ## Looking for more help?
 If you haven't been able to find the answer to your question in the wiki or in the FAQ, you may post a question in the Discussions section [here](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/discussions).
