@@ -5,7 +5,7 @@ This page contains instructions for running subjects through the TVB-UKBB pipeli
 ## Loading the Singularity Image
 ```
 module load StdEnv/2020 gcc/9.3.0 afni/20.3.05 freesurfer/7.1.0 
-module load singularity
+module load apptainer
 ```
 
 ## Submitting a Single Subject
