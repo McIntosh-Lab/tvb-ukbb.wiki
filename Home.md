@@ -9,7 +9,7 @@ The paper has a full overview of the methods for the overall pipeline and each s
 ## Searching the Wiki
 To search for content in our codebase, wiki, or discussions, enter the following in the GitHub search bar:
 
-`repo:McIntosh-Lab-RRI/tvb-ukbb <content_keywords>`
+`repo:McIntosh-Lab/tvb-ukbb <content_keywords>`
 
 ## Wiki Outline
 
