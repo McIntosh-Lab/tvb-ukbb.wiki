@@ -5,7 +5,7 @@ This page contains instructions for installing the TVB-UKBB pipeline for users u
 
 All of the dependencies we need are provided by ARC's [module system](https://docs.computecanada.ca/wiki/Modules). To load Singularity for installation, simply type:
 
-    module load singularity
+    module load apptainer
 
 and Singularity will be added to your environment. We'll be using this later in the installation for the dependencies not included in the Singularity container.
 
