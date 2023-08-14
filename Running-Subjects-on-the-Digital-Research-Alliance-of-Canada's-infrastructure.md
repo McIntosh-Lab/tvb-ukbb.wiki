@@ -8,6 +8,12 @@ module load StdEnv/2020 gcc/9.3.0 afni/20.3.05 freesurfer/7.1.0
 module load apptainer
 ```
 
+If you are using the `Cam-CAN_dev_CPU` or `ADNI3_dev_CPU` branches, run the following instead:
+```
+module load StdEnv/2020 gcc/9.3.0
+module load apptainer
+```
+
 ## Submitting a Single Subject
 
 Once the Singularity Image has been loaded, there are three options for submitting a single subject:
