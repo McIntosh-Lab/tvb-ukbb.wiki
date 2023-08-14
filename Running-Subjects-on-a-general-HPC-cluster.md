@@ -4,7 +4,7 @@ These instructions are a stripped-down version of the [Running Subjects on Compu
 ## Loading the Dependencies and Singularity Image
 Load your dependencies (i.e. AFNI, FreeSurfer) and your Singularity image into your environment. Again, see the Compute Canada documentation for examples on an existing HPC system. Compute Canada uses the `module` system to load software packages and dependencies.
 
-Note that if you are using the `Cam-CAN_dev_CPU` or `ADNI3_dev_CPU` branches and the corresponding container, that you will not need to load AFNI and FreeSurfer. These are already included in the container.
+If you are using the `Cam-CAN_dev_CPU` or `ADNI3_dev_CPU` branches, you should not load AFNI and FreeSurfer. These are already included in the corresponding container.
 
 ## Submitting a Single Subject
 
