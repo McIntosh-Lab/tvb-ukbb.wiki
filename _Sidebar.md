@@ -24,3 +24,4 @@
   * [Miscellaneous Tools](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Miscellaneous-Tools)
     * [Reparcellation Tool](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Reparcellation-Tool)
 * [FAQ](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/FAQ)
+* [Acknowledgements](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Acknowledgements)
