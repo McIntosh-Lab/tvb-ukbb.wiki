@@ -1,4 +1,7 @@
 We'd like to thank the following contributors to our pipeline and repository:
 
-* [Yile Wang](https://yilewang.github.io/) for their help in maintaining the pipeline and container, and supporting our Discussions page.
-* All contributors to our [Discussions page](https://github.com/McIntosh-Lab/tvb-ukbb/discussions) for their help in uncovering issues in our pipeline and making our documentation more accessible and comprehensive.
+* [Josh Neudorf](https://github.com/joshneudorf) for making bugfixes to tract length calculations (#3fb0159).
+* [Leanne Rokos](https://github.com/lrokos) for contributing the [POND branch](https://github.com/McIntosh-Lab/tvb-ukbb/tree/POND) and testing bugfixes.
+* [Patrick Mahon](https://github.com/pmahon3) for maintaining and refactoring the pipeline.
+* [Yile Wang](https://yilewang.github.io/) for maintaining the pipeline and container, and supporting our Discussions page.
+* All contributors to our [Discussions page](https://github.com/McIntosh-Lab/tvb-ukbb/discussions) for uncovering issues in our pipeline and making our documentation more accessible and comprehensive.
