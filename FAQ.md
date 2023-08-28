@@ -28,6 +28,44 @@ The subject you are processing with the reparcellation tool MUST have been alrea
 We suggest using or adapting from the `Cam-CAN_dev_CPU` or `ADNI3_dev_CPU` branches. There is a [slightly different environment setup](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Running-Subjects-on-the-Digital-Research-Alliance-of-Canada's-infrastructure#loading-the-singularity-image) and a [corresponding container](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Installing-on-Digital-Research-Alliance-of-Canada's-infrastructure#download-the-tvb-ukbb-singularity-container) that should be used with these branches.
 We are currently working on a GPU implementation of the pipeline that also addresses this error.
 
+You may also choose to run most of the pipeline with a GPU-compatible branch (e.g. `Cam-CAN` or `ADNI3_dev`) and run only the QC subpipeline with `Cam-CAN_dev_CPU` or `ADNI3_dev_CPU`. These instructions assume you're working with the `ADNI3_dev` and `ADNI3_dev_CPU` branches in Compute Canada.
+
+1. Clone `ADNI3` and `ADNI3_dev_CPU` branches into two separate directories.
+2. Comment out the QC subpipeline in `bb_pipeline_tools/bb_pipeline.py` of your `ADNI3` pipeline and comment all other subpipelines in `bb_pipeline_tools/bb_pipeline.py` of your `ADNI3_dev_CPU` pipeline. Specifically, comment out lines 126-129 in `ADNI3_dev`:
+```
+tvb_bb_QC(
+            subject,
+            fileConfig
+        )
+``` 
+and comment out lines 87,89,113,139,140,142-144 in `ADNI3_dev_CPU`:
+```
+fileConfig = bb_basic_QC(subject, fileConfig)
+logger.info("File configuration after running file manager: " + str(fileConfig))
+bb_pipeline_struct(subject, runTopup, fileConfig)
+bb_pipeline_func(subject, fileConfig)
+bb_pipeline_diff(subject, fileConfig)
+bb_IDP(
+            subject, fileConfig
+        )
+```
+3. Edit your submission script so that it points to both pipelines and both corresponding containers:
+```
+#!/bin/bash
+#SBATCH --account=ACCOUNT
+#SBATCH --mail-user=EMAIL
+#SBATCH --mail-type=FAIL
+#SBATCH --gres=gpu:1
+#SBATCH --cpus-per-task=6
+#SBATCH --mem=128000MB
+#SBATCH --time=0-23:00
+
+
+singularity run --nv -B /scratch -B /cvmfs -B /project -B /home -B ~/.Xauthority /path/to/GPU-SIF/tvb-ukbb_1.0.sif ${1} /path/to/ADNI3_dev/tvb-ukbb
+apptainer run --nv -B /scratch -B /cvmfs -B /project -B /home -B ~/.Xauthority /path/to/CPU-SIF/tvb-ukbb.sif ${1} /path/to/ADNI3_dev_CPU/tvb-ukbb
+```
+4.  Use the submission script as usual!
+
 
 ## Looking for more help?
 If you haven't been able to find the answer to your question in the wiki or in the FAQ, you may post a question in the Discussions section [here](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/discussions).
