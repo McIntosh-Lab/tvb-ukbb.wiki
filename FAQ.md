@@ -50,7 +50,7 @@ bb_IDP(
         )
 ```
 
-3. Edit your submission script so that it points to both pipelines and both corresponding containers:
+3. Edit your submission script so that it calls both pipelines (in correct order) and points to both corresponding containers:
 
 ```
 #!/bin/bash
