@@ -49,7 +49,7 @@ bb_IDP(
             subject, fileConfig
         )
 ```
-3. Edit your submission script so that it points to both pipelines and both corresponding containers:
+\t3. Edit your submission script so that it points to both pipelines and both corresponding containers:
 ```
 #!/bin/bash
 #SBATCH --account=ACCOUNT
