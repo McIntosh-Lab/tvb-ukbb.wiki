@@ -28,9 +28,9 @@ The subject you are processing with the reparcellation tool MUST have been alrea
 We suggest using or adapting from the `Cam-CAN_dev_CPU` or `ADNI3_dev_CPU` branches. There is a [slightly different environment setup](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Running-Subjects-on-the-Digital-Research-Alliance-of-Canada's-infrastructure#loading-the-singularity-image) and a [corresponding container](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Installing-on-Digital-Research-Alliance-of-Canada's-infrastructure#download-the-tvb-ukbb-singularity-container) that should be used with these branches.
 We are currently working on a GPU implementation of the pipeline that also addresses this error.
 
-You may also choose to run most of the pipeline with a GPU-compatible branch (e.g. `Cam-CAN` or `ADNI3_dev`) and run only the QC subpipeline with `Cam-CAN_dev_CPU` or `ADNI3_dev_CPU`. These instructions assume you're working with the `ADNI3_dev` and `ADNI3_dev_CPU` branches in Compute Canada.
+You may also choose to run most of the pipeline with a GPU-compatible branch (e.g. `Cam-CAN` or `ADNI3_dev`) and run only the QC subpipeline with `Cam-CAN_dev_CPU` or `ADNI3_dev_CPU`. Until we publish a GPU implementation of the pipeline that also addresses the OSMesa error, this fix will allow you to take advantage of GPU acceleration while avoiding the OSMesa error. These instructions assume you're working with the `ADNI3_dev` and `ADNI3_dev_CPU` branches in Compute Canada. Exact line numbers and commands may differ if you're working wit `Cam-CAN` and `Cam-CAN_dev_CPU`
 
-1. Clone `ADNI3` and `ADNI3_dev_CPU` branches into two separate directories.
+1. Clone `ADNI3_dev` and `ADNI3_dev_CPU` branches into two separate directories.
 2. Comment out the QC subpipeline in `bb_pipeline_tools/bb_pipeline.py` of your `ADNI3` pipeline and comment all other subpipelines in `bb_pipeline_tools/bb_pipeline.py` of your `ADNI3_dev_CPU` pipeline. Specifically, comment out lines 126-129 in `ADNI3_dev`:
 ```
 tvb_bb_QC(
