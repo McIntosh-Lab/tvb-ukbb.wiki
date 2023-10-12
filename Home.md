@@ -18,7 +18,7 @@ To search for content in our codebase, wiki, or discussions, enter the following
 * [User Guide](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/User-Guide)
   * [Installation](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Installation)
     * [Installation on a General HPC/non-HPC System](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Installing-on-a-General-HPC-System)
-    * [Installing on Digital Research Alliance of Canada's infrastructure](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Installing-on-Compute-Canada)
+    * [Installing on Digital Research Alliance of Canada's infrastructure](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Installing-on-Digital-Research-Alliance-of-Canada's-infrastructure)
     * [Installing on SGE (legacy)](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Installing-on-SGE)
   * [Basic Usage](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Basic-Usage)
     * [Running Subjects on a General HPC/non-HPC system](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Running-Subjects-on-a-general-HPC-cluster)
