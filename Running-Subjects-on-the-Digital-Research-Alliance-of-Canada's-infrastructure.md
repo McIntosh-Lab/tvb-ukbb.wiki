@@ -58,7 +58,7 @@ Note: the TVB-UKBB pipeline requires a P100-type GPU to properly run the CUDA-en
 <br>
 
 ### 2) Running `singularity run`
-This method allows you to directly execute the container on a subject without using SLURM. This will run on the machine you're logged into so be careful if you're just on a login node. Ensure you are in the directory containing all subject folders. \<subjDir\> should be the name of the subdirectory for your subject (e.g. sub-0001)
+This method allows you to directly execute the container on a subject without using SLURM. This will run on the machine you're logged into so be careful if you're just on a login node. Make sure to allocate [an interactive session on Compute Canada](https://docs.alliancecan.ca/wiki/Running_jobs#Interactive_jobs) before running this. Ensure you are in the directory containing all subject folders. \<subjDir\> should be the name of the subdirectory for your subject (e.g. sub-0001)
 
 ```
 singularity run --nv -B /scratch -B /cvmfs -B /project <path/to/singularity/image/file> <subjDir> <path/to/tvb-ukbb/>
@@ -67,7 +67,7 @@ singularity run --nv -B /scratch -B /cvmfs -B /project <path/to/singularity/imag
 <br>
 
 ### 3) Running `bb_pipeline.py` from inside the Singularity Image
-This method creates an interactive session where you execute the container as a terminal. From inside the container you can run subjects, test out changes, etc. Interactive mode will likely not complete a full subject if you're running it in a timed live allocation, so keep this in mind.
+This method creates an interactive session where you execute the container as a terminal. From inside the container you can run subjects, test out changes, etc. Interactive mode will likely not complete a full subject if you're running it in a timed live allocation, so keep this in mind. Again, make sure to allocate [an interactive session on Compute Canada](https://docs.alliancecan.ca/wiki/Running_jobs#Interactive_jobs) before running this.
 
 
 Enter the Singularity Shell:
