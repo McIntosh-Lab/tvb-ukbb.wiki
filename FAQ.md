@@ -5,6 +5,7 @@ This page contains frequently asked questions and common mistakes.
 * [Can I use the structural connectivity matrices as-is?](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/FAQ#can-i-use-the-structural-connectivity-matrices-as-is)
 * [I need to reprocess my subject. Is there anything I need to watch out for?](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/FAQ#i-need-to-reprocess-my-subject-is-there-anything-i-need-to-watch-out-for)
 * [I used the reparcellation tool but received incomplete outputs. What went wrong?](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/FAQ#i-used-the-reparcellation-tool-but-received-incomplete-outputs-what-went-wrong)
+* [What is the order of ROIs in the TVB output files?](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/FAQ#what-is-the-order-of-rois-in-the-tvb-output-files)
 * [My QC Pipeline isn't running correctly. I am getting a `AttributeError: 'GLXPlatform' object has no attribute 'OSMesa'` error. ](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/FAQ#my-qc-pipeline-isnt-running-correctly-i-am-getting-a-attributeerror-glxplatform-object-has-no-attribute-osmesa-error)
 * [Looking for more help?](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/FAQ/_edit#looking-for-more-help)
 
