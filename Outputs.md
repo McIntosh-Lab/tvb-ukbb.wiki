@@ -6,7 +6,7 @@ The pipeline generates TVB-ready outputs in the form of a .zip file, which conta
 * centres.txt: ROI centroids and labels
 
 
-**The order of ROIs in all the above files corresponds to the order of appearance of ROIs in your parcellation's LUT - NOT the ROI number (first column of the LUT). For instance, if using TVB_SchaeferTian_220, ROIs will appear in order: LH cortex, LH subcortex, RH cortex, RH subcortex.**
+**The order of ROIs in all the above files corresponds to the sequence in which ROIs appear in your parcellation's LUT, rather than by the ROI number listed in the first column of the LUT. For example, when using the TVB_SchaeferTian_220 parcellation, the sequence of ROIs will follow this order: left hemisphere cortex, left hemisphere subcortex, right hemisphere cortex, and right hemisphere subcortex.**
 
 
 _Note: Structural connectivity (weights and tract lengths) matrices are symmetrized but otherwise untouched. It is recommended that users additionally threshold their structural connectivity matrices according to their needs._
