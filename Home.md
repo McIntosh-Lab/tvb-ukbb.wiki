@@ -11,6 +11,11 @@ To search for content in our codebase, wiki, or discussions, enter the following
 
 `repo:McIntosh-Lab/tvb-ukbb <content_keywords>`
 
+
+## Need help?
+Check our the [FAQ](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/FAQ) or [Discussions Page](https://github.com/McIntosh-Lab/tvb-ukbb/discussions) if you need help.
+
+
 ## Wiki Outline
 
 * [Home](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Home)
