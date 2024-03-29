@@ -13,7 +13,7 @@ To search for content in our codebase, wiki, or discussions, enter the following
 
 
 ## Need help?
-Check our the [FAQ](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/FAQ) or [Discussions Page](https://github.com/McIntosh-Lab/tvb-ukbb/discussions) if you need help.
+Check out the [FAQ](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/FAQ) or [Discussions Page](https://github.com/McIntosh-Lab/tvb-ukbb/discussions) if you need help.
 
 
 ## Wiki Outline
