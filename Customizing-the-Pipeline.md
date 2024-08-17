@@ -20,7 +20,7 @@ If you also wish to compute the temporal signal-to-noise ratio of highly suscept
 You may also want to run the pipeline on an already processed subject using a different parcellation. In that case, check out the page on running the reparcellation script.
 
 **IMPORTANT:**
-Currently, the pipeline recognizes subcortical regions according to their the lookup table. Cortical regions must have a "RH" or "LH" in their ROI name while subcortical regions should have a "rh" or "lh" in their ROI names. 
+Currently, the pipeline recognizes subcortical regions according to the parcellation lookup table. Cortical regions must have a "RH" or "LH" in their ROI name while subcortical regions should have a "rh" or "lh" in their ROI names. 
 
 <br>
 
