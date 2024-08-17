@@ -12,6 +12,7 @@
     * [Running Subjects on Digital Research Alliance of Canada's infrastructure](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Running-Subjects-on-the-Digital-Research-Alliance-of-Canada's-infrastructure)
     * [Running Subjects on SGE (legacy)](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Running-Subjects-on-SGE)
   * [Customizing the pipeline to your dataset](https://github.com/McIntosh-Lab-RRI/tvb-ukbb/wiki/Customizing-the-Pipeline)
+    * [Specifying a Parcellation](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Customizing-the-Pipeline#parcellations)
     * [Modifying init_vars](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Modifying-init_vars)
     * [Supported Features](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Supported-Features)
     * [Modifying `bb_file_manager.py` to capture input files](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Modifying-bb_file_manager.py-to-capture-input-files)
