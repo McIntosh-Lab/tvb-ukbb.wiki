@@ -6,7 +6,7 @@ This page contains instructions for running subjects through the TVB-UKBB pipeli
 [Running Subjects on a General HPC/non-HPC Cluster](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Running-Subjects-on-a-general-HPC-cluster)
 
 # Digital Alliance of Canada's Infrastructure
-[Running Subjects on Digital Alliance of Canada's Infrastructure](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Running-Subjects-on-the-Digital-Research-Alliance-of-Canada's-infrastructrue)
+[Running Subjects on Digital Alliance of Canada's Infrastructure](https://github.com/McIntosh-Lab/tvb-ukbb/wiki/Running-Subjects-on-the-Digital-Research-Alliance-of-Canada's-infrastructure)
 
 
 
